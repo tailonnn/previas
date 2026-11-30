@@ -1,0 +1,28 @@
+name: Baixar fotos de banco
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['modelo/fotos.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar
+        run: |
+          mkdir -p modelo/candidatas
+          grep -v '^#' modelo/fotos.txt | while read dest id rest; do
+            [ -z "$dest" ] && continue
+            curl -fsSL "https://images.unsplash.com/${id}?w=1600&q=72&fm=jpg&fit=max" -o "modelo/candidatas/${dest}.jpg" || echo "falhou $dest"
+          done
+          ls -la modelo/candidatas
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modelo/candidatas
+          git commit -m "Baixa fotos candidatas (Unsplash License)" || exit 0
+          git push
