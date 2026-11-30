@@ -1,0 +1,15 @@
+# destino  id-da-foto-no-unsplash  pagina  autor   (Unsplash License)
+b-01 photo-1634302104565-cc698ee83144 unsplash.com/photos/FtYpeIRDzaw Hair Spies
+b-02 photo-1605497788245-3c047575d789 unsplash.com/photos/7Fxxt8Of_mc delfina pan
+b-03 photo-1593702233354-259d1f794ed1 unsplash.com/photos/y9xnUFMFGKw Michael DeMoya
+b-04 photo-1634302086887-13b5585a8831 unsplash.com/photos/LU2XkVyhf_c Hair Spies
+b-05 photo-1541533848490-bc8115cd6522 unsplash.com/photos/CCTCHXEsan8 John Arano
+b-06 photo-1599011176306-4a96f1516d4d unsplash.com/photos/4k60yfGy7fU
+b-07 photo-1600948836101-f9ffda59d250 unsplash.com/photos/jsuWg7IXx1k Greg Trowman
+s-01 photo-1580618672591-eb180b1a973f unsplash.com/photos/FkAZqQJTbXM Adam Winger
+s-02 photo-1734111719430-fe4a3973f8af unsplash.com/photos/MmDO1-ezCE4 Jenna Oslin
+s-03 photo-1781450090585-1a511b7066d9 unsplash.com/photos/_Fy7Kq0w6OI Barney Goodman
+s-04 photo-1700760934268-8aa0ef52ce0a unsplash.com/photos/V2HDOQTJh3o Farhad Ibrahimzade
+s-05 photo-1629397685944-7073f5589754 unsplash.com/photos/wSpkThmoZQc Giorgio Trovato
+s-06 photo-1560869713-7d0a29430803 unsplash.com/photos/MMz03PyCOZg Baylee Gramling
+s-07 photo-1774660810725-fb04e002003d unsplash.com/photos/g0cSOCHaHiY Alexander Mass
