@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Família Rodrigues · Guaramirim/SC</title>
+<meta name="description" content="Barbearia Família Rodrigues no Centro de Guaramirim/SC. Corte, barba e atendimento nota 5,0 no Google. Agende pelo WhatsApp.">
+<link href="../fonts/fonts-f557d82e.css" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141210; --ink-2:#1d1a17; --ink-3:#2a2622;
+    --cream:#f4ede2; --muted:#b9ad9c; --brass:#c9a24a; --brass-2:#e2c27a;
+    --red:#a3322a; --line:rgba(244,237,226,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  /* faixa de prévia */
+  .preview-bar{background:var(--brass);color:var(--ink);font-size:.82rem;font-weight:600;text-align:center;padding:.5rem 1rem}
+  .preview-bar a{text-decoration:underline}
+
+  /* topo */
+  header{position:sticky;top:0;z-index:20;background:rgba(20,18,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:.7rem;font-family:"DM Serif Display",serif;font-size:1.25rem;letter-spacing:.01em}
+  .pole{width:12px;height:34px;border-radius:6px;border:2px solid var(--brass);background:repeating-linear-gradient(135deg,var(--cream) 0 5px,var(--red) 5px 10px,var(--cream) 10px 15px,#2b4a7e 15px 20px);background-size:100% 28px;animation:spin 1.6s linear infinite}
+  @keyframes spin{to{background-position:0 28px}}
+  @media (prefers-reduced-motion:reduce){.pole{animation:none}}
+  .nav-links{display:flex;gap:1.8rem;font-size:.92rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--cream)}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:#25d366;color:#08240f}
+  .btn-wa:hover{background:#2fe373}
+  .btn-ghost{border:1px solid var(--line);color:var(--cream)}
+  .btn-ghost:hover{border-color:var(--brass)}
+  .btn-sm{padding:.6rem 1rem;font-size:.88rem}
+  @media (max-width:760px){.nav-links{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:6.5rem 0 5.5rem;border-bottom:1px solid var(--line)}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 420px at 85% 10%,rgba(201,162,74,.18),transparent 60%),
+    radial-gradient(600px 400px at 0% 100%,rgba(163,50,42,.16),transparent 60%);pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-2);margin-bottom:1.2rem}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--brass)}
+  h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.01em}
+  h1 em{color:var(--brass-2);font-style:italic}
+  .lead{margin:1.4rem 0 2.2rem;font-size:1.12rem;color:var(--muted);max-width:34rem}
+  .cta{display:flex;flex-wrap:wrap;gap:.8rem}
+  .rating-card{background:linear-gradient(160deg,var(--ink-3),var(--ink-2));border:1px solid var(--line);border-radius:22px;padding:2rem;text-align:center}
+  .rating-num{font-family:"DM Serif Display",serif;font-size:4.4rem;line-height:1;color:var(--brass-2)}
+  .stars{color:var(--brass);font-size:1.35rem;letter-spacing:.2em;margin:.5rem 0}
+  .rating-card p{color:var(--muted);font-size:.95rem}
+  .rating-card a{display:inline-block;margin-top:1rem;font-size:.88rem;color:var(--brass-2);border-bottom:1px solid rgba(226,194,122,.4)}
+  @media (max-width:860px){.hero{padding:4.5rem 0 4rem}.hero-grid{grid-template-columns:1fr}}
+
+  /* seções */
+  section{padding:5.5rem 0;border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.8rem;flex-wrap:wrap}
+  h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(2rem,4vw,2.9rem);line-height:1.1}
+  .sec-head p{color:var(--muted);max-width:28rem}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .svc{background:var(--ink);padding:1.8rem 1.6rem;display:flex;flex-direction:column;gap:.5rem;transition:background .2s}
+  .svc:hover{background:var(--ink-2)}
+  .svc-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+  .svc h3{font-size:1.08rem;font-weight:600}
+  .price{font-family:"DM Serif Display",serif;color:var(--brass-2);font-size:1.3rem;white-space:nowrap}
+  .svc p{color:var(--muted);font-size:.92rem}
+  .note{margin-top:1rem;font-size:.82rem;color:var(--muted);font-style:italic}
+  @media (max-width:860px){.services{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.services{grid-template-columns:1fr}}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+  .about-art{aspect-ratio:4/3;border-radius:22px;border:1px solid var(--line);background:
+    repeating-linear-gradient(135deg,rgba(201,162,74,.08) 0 18px,transparent 18px 36px),
+    linear-gradient(160deg,var(--ink-3),var(--ink-2));display:grid;place-items:center;position:relative}
+  .about-art span{font-family:"DM Serif Display",serif;font-size:clamp(3rem,7vw,5.5rem);color:rgba(244,237,226,.9);line-height:.9;text-align:center}
+  .about-art small{position:absolute;bottom:1rem;left:0;right:0;text-align:center;font-size:.78rem;color:var(--muted)}
+  .about p{color:var(--muted);margin-top:1.2rem}
+  .about ul{list-style:none;margin-top:1.6rem;display:grid;gap:.75rem}
+  .about li{display:flex;gap:.75rem;align-items:flex-start}
+  .about li::before{content:"✦";color:var(--brass)}
+  @media (max-width:860px){.about{grid-template-columns:1fr}}
+
+  .visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem}
+  .info{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:2.2rem;display:flex;flex-direction:column;gap:1.5rem}
+  .info h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-2);margin-bottom:.35rem;font-weight:600}
+  .info p{color:var(--cream)}
+  .map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+  .map iframe{width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.35) contrast(1.05)}
+  @media (max-width:860px){.visit{grid-template-columns:1fr}}
+
+  .final{text-align:center;padding:6rem 0}
+  .final h2{margin-bottom:1rem}
+  .final p{color:var(--muted);margin-bottom:2rem}
+
+  footer{padding:2.2rem 0 6rem;color:var(--muted);font-size:.85rem}
+  .foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  .float-wa{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .float-wa svg{width:30px;height:30px}
+.map-load{width:100%;min-height:360px;border:0;background:var(--ink-2,#222);color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;padding:1.5rem;text-align:center}.map-load strong{font-size:1.05rem}.map-load small{opacity:.75;max-width:32ch}</style>
+</head>
+<body>
+
+<div class="preview-bar">Prévia de site criada por Tailon Vieira para a Barbearia Família Rodrigues · não é o site oficial · <a href="https://wa.me/5547991477267">falar sobre esta proposta</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo"><span class="pole" aria-hidden="true"></span>Família Rodrigues</a>
+    <nav class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">A barbearia</a>
+      <a href="#visite">Como chegar</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/5547984508646?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Centro · Guaramirim/SC</div>
+        <h1>Corte de respeito,<br><em>atendimento de família.</em></h1>
+        <p class="lead">Barbearia Família Rodrigues: corte, barba e acabamento caprichado na Rua 28 de Agosto. Escolha seu horário pelo WhatsApp em menos de um minuto.</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/5547984508646?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+            Agendar pelo WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#visite">Como chegar</a>
+        </div>
+      </div>
+      <aside class="rating-card">
+        <div class="rating-num">5,0</div>
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <p>Nota máxima em <strong>121 avaliações</strong> de clientes no Google</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Barbearia+Fam%C3%ADlia+Rodrigues+Guaramirim" target="_blank" rel="noopener">Ver avaliações no Google →</a>
+      </aside>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Serviços</h2>
+        <p>Do corte clássico ao degradê, com barba na toalha quente e acabamento na navalha.</p>
+      </div>
+      <div class="services">
+        <div class="svc"><div class="svc-top"><h3>Corte masculino</h3><span class="price">R$ —</span></div><p>Tesoura ou máquina, do clássico ao degradê.</p></div>
+        <div class="svc"><div class="svc-top"><h3>Barba</h3><span class="price">R$ —</span></div><p>Toalha quente, navalha e finalização.</p></div>
+        <div class="svc"><div class="svc-top"><h3>Corte + barba</h3><span class="price">R$ —</span></div><p>O combo completo para sair renovado.</p></div>
+        <div class="svc"><div class="svc-top"><h3>Corte infantil</h3><span class="price">R$ —</span></div><p>Paciência e capricho para os pequenos.</p></div>
+        <div class="svc"><div class="svc-top"><h3>Sobrancelha</h3><span class="price">R$ —</span></div><p>Alinhamento na navalha ou na pinça.</p></div>
+        <div class="svc"><div class="svc-top"><h3>Pigmentação</h3><span class="price">R$ —</span></div><p>Preenchimento para barba e cabelo.</p></div>
+      </div>
+      <p class="note">Serviços e valores de exemplo: na versão final entram os serviços e preços reais da barbearia.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="about-art"><span>Família<br>Rodrigues</span><small>espaço para as fotos da barbearia</small></div>
+      <div>
+        <div class="eyebrow">A barbearia</div>
+        <h2>Tradição de família na Rua 28 de Agosto</h2>
+        <p>Texto de apresentação da barbearia: a história, quem são os barbeiros e o que faz o cliente voltar. Na versão final, este texto é escrito junto com vocês.</p>
+        <ul>
+          <li>Nota 5,0 no Google, com mais de 120 avaliações</li>
+          <li>No Centro de Guaramirim, fácil de chegar</li>
+          <li>Agendamento rápido pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite">
+    <div class="wrap">
+      <div class="sec-head"><h2>Venha nos visitar</h2></div>
+      <div class="visit">
+        <div class="info">
+          <div><h3>Endereço</h3><p>R. Vinte e Oito de Agosto, 2383 · Centro<br>Guaramirim · SC</p></div>
+          <div><h3>WhatsApp</h3><p>(47) 98450-8646</p></div>
+          <div><h3>Horários</h3><p>Horários de atendimento (a confirmar com a barbearia)</p></div>
+          <div class="cta">
+            <a class="btn btn-wa btn-sm" href="https://wa.me/5547984508646?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+            <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=R.+Vinte+e+Oito+de+Agosto,+2383,+Guaramirim,+SC" target="_blank" rel="noopener">Abrir rota</a>
+          </div>
+        </div>
+        <div class="map">
+          <button type="button" class="map-load" data-src="https://www.google.com/maps?q=Barbearia+Fam%C3%ADlia+Rodrigues,+R.+Vinte+e+Oito+de+Agosto,+2383,+Guaramirim,+SC&output=embed"><strong>Ver mapa</strong><small>Ao clicar, o mapa é carregado do Google Maps.</small></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="final">
+    <div class="wrap">
+      <h2>Bora dar um trato no visual?</h2>
+      <p>Chama no WhatsApp e garante seu horário.</p>
+      <a class="btn btn-wa" href="https://wa.me/5547984508646?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar agora</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© Barbearia Família Rodrigues · Guaramirim/SC</span>
+    <span>Prévia por Tailon Vieira · (47) 99147-7267 · <a href="../privacidade/">Política de privacidade</a></span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5547984508646?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#08240f"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+</a>
+
+<script>document.querySelectorAll('.map-load').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.title='Mapa';f.src=b.dataset.src;f.setAttribute('allowfullscreen','');b.parentNode.replaceChild(f,b);});});</script>
+</body>
+</html>
