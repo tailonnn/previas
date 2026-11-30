@@ -1,0 +1,35 @@
+{# Peças técnicas compartilhadas. A aparência fica em cada template. #}
+{% macro foto(n, i, cls='', eager=False, legenda=True, extra='') -%}
+{% set f = n.fotos[i % (n.fotos|length)] %}
+{% if f in n.fotos_ok %}
+<figure class="ph {{ cls }}" {{ extra|safe }}><img src="../img/{{ f.arquivo }}" alt="{{ f.alt }}" {% if not eager %}loading="lazy" {% endif %}decoding="async">{% if legenda %}<figcaption>{{ f.legenda }} · foto ilustrativa</figcaption>{% endif %}</figure>
+{% else %}
+<figure class="ph ph-vazio {{ cls }}" role="img" aria-label="Espaço para foto: {{ f.legenda }}" {{ extra|safe }}><span class="ph-mark" aria-hidden="true">{{ f.legenda }}</span>{% if legenda %}<figcaption>foto do cliente</figcaption>{% endif %}</figure>
+{% endif %}
+{%- endmacro %}
+
+{% macro wa_icon() -%}<svg class="i-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>{%- endmacro %}
+{% macro arrow() -%}<svg class="i-arrow" viewBox="0 0 20 12" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>{%- endmacro %}
+{% macro star() -%}<svg class="i-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 2 3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg>{%- endmacro %}
+{% macro stars(n) -%}<span class="stars" role="img" aria-label="Nota {{ n.nota }} de 5">{% for i in range(5) %}{{ star() }}{% endfor %}</span>{%- endmacro %}
+
+{% macro msg(n, s) -%}{{ n.wa(s.msg or 'Olá! Vi o site e quero agendar: ' ~ s.nome ~ '.') }}{%- endmacro %}
+
+{% macro nota_texto(n, quem='clientes') -%}Nota {{ n.nota }} no Google em {{ n.avaliacoes }} avaliações de {{ quem }}, consultada em {{ n.nota_data }}.{%- endmacro %}
+
+{% macro horarios(n, vazio) -%}
+{% if n.horarios %}<dl class="hours">{% for h in n.horarios %}<div><dt>{{ h.dias }}</dt><dd>{{ h.horas }}</dd></div>{% endfor %}</dl>
+{% else %}<p class="hours">{{ vazio }}</p>{% endif %}
+{%- endmacro %}
+
+{% macro mapa(n, conteudo='') -%}
+<button type="button" class="map-load" data-src="{{ n.maps_embed }}" data-href="{{ n.maps_busca }}" aria-label="Ver mapa de {{ n.nome }} (carrega o Google Maps)"><svg class="map-art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M-10 210 C 80 190, 150 240, 230 205 S 360 150, 420 170" stroke-width="14" opacity=".5"/><path d="M60 -10 L 110 320 M 250 -10 L 215 320 M -10 70 L 420 110 M -10 140 L 420 150" stroke-width="7"/><path d="M160 -10 L 175 320 M 330 -10 L 310 320 M -10 250 L 420 268 M -10 30 L 420 50 M 20 -10 L 40 320 M 380 -10 L 372 320" stroke-width="3"/><path d="M120 95 L 245 108 M 180 160 L 300 165 M 40 180 L 150 170" stroke-width="2" stroke-dasharray="2 6"/></g></svg>{{ conteudo|safe }}<strong>Ver mapa</strong><span class="addr">{{ n.endereco_linha }}</span><span class="go"><span>Mostrar localização</span></span><small>O mapa do Google abre aqui ao tocar.</small></button>
+{%- endmacro %}
+
+{% macro insta(n) -%}@{{ n.instagram.rstrip('/').split('/')[-1] }}{%- endmacro %}
+
+{% macro legal(n) -%}<span>Prévia por {{ n.autor }} · {{ n.autor_tel }} · <a href="../privacidade/">Política de privacidade</a></span>{%- endmacro %}
+
+{% macro preview_bar(n) -%}<div class="preview-bar">Prévia de site criada por {{ n.autor }} para {{ n.nome }} · não é o site oficial · <a href="https://wa.me/{{ n.autor_wa }}">falar sobre esta proposta</a></div>{%- endmacro %}
+
+{% macro sr(t) -%}<span class="sr">{{ t }}</span>{%- endmacro %}

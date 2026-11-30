@@ -1,0 +1,1112 @@
+{
+  "comum": {
+    "cidade": "Guaramirim",
+    "uf": "SC",
+    "autor": "Tailon Vieira",
+    "autor_wa": "5547991477267",
+    "autor_tel": "(47) 99147-7267",
+    "nota_data": "30/11/2026",
+    "mensagem_padrao": "Olá! Vi o site e quero agendar um horário."
+  },
+  "negocios": [
+    {
+      "slug": "familia-rodrigues",
+      "segmento": "barbearia",
+      "paleta": "bronze",
+      "nome": "Barbearia Família Rodrigues",
+      "nome_curto": "Família Rodrigues",
+      "tipo": "Barbearia",
+      "whatsapp": "47984508646",
+      "endereco": "R. Vinte e Oito de Agosto, 2383",
+      "bairro": "Centro",
+      "instagram": null,
+      "nota": "5,0",
+      "avaliacoes": 121,
+      "titulo": [
+        "Corte de respeito.",
+        "Atendimento de família."
+      ],
+      "descricao_meta": "Barbearia Família Rodrigues no Centro de Guaramirim/SC. Corte, barba e acabamento, nota 5,0 no Google. Agende pelo WhatsApp.",
+      "lead": "Corte, barba e acabamento caprichado na Rua 28 de Agosto, Centro de Guaramirim. Escolha seu horário pelo WhatsApp em menos de um minuto.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha ou na pinça."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Tradição de família na Rua 28 de Agosto.",
+      "sobre_texto": "Aqui entra a história da barbearia: quem são os barbeiros, há quanto tempo atendem e o que faz o cliente voltar. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 5,0",
+          "Com 121 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua 28 de Agosto, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "barbearia/hero.jpg",
+          "alt": "Barbeiro acertando a barba de um cliente com tesoura",
+          "legenda": "Barba"
+        },
+        {
+          "arquivo": "barbearia/g1.jpg",
+          "alt": "Cliente visto de cima durante um corte com risca lateral",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "barbearia/g2.jpg",
+          "alt": "Barbeiro fazendo degradê na máquina",
+          "legenda": "Degradê"
+        },
+        {
+          "arquivo": "barbearia/g3.jpg",
+          "alt": "Cadeiras e espelhos redondos de uma barbearia",
+          "legenda": "O espaço"
+        },
+        {
+          "arquivo": "barbearia/g4.jpg",
+          "alt": "Corte na tesoura, visto de perto",
+          "legenda": "Tesoura"
+        },
+        {
+          "arquivo": "barbearia/g5.jpg",
+          "alt": "Barbeiro fazendo o acabamento na nuca do cliente",
+          "legenda": "Acabamento"
+        }
+      ],
+      "horarios": null,
+      "final": "Seu horário está a um clique."
+    },
+    {
+      "slug": "sidney-rodrigues",
+      "segmento": "salao",
+      "paleta": "terracota",
+      "nome": "Studio Sidney Rodrigues",
+      "nome_curto": "Sidney Rodrigues",
+      "tipo": "Studio de beleza",
+      "schema_tipo": "HairSalon",
+      "whatsapp": "47997747719",
+      "endereco": "R. 28 de Agosto, 3664",
+      "bairro": "Avaí",
+      "instagram": null,
+      "nota": "4,9",
+      "avaliacoes": 57,
+      "titulo_a": "Seu cabelo",
+      "titulo_b": "em boas mãos.",
+      "descricao_meta": "Studio Sidney Rodrigues no Avaí, em Guaramirim/SC. Corte, coloração, mechas e tratamentos. Nota 4,9 no Google. Agende pelo WhatsApp.",
+      "lead": "Corte, cor e tratamentos no Avaí, em Guaramirim. Um atendimento sem pressa, pensado para o seu rosto, o seu cabelo e a sua rotina.",
+      "servicos": [
+        {
+          "nome": "Corte feminino",
+          "desc": "Pensado para o seu rosto e estilo.",
+          "msg": "Olá! Vi o site e quero agendar um corte."
+        },
+        {
+          "nome": "Coloração",
+          "desc": "Cor uniforme e cobertura de brancos.",
+          "msg": "Olá! Vi o site e quero agendar uma coloração."
+        },
+        {
+          "nome": "Mechas e luzes",
+          "desc": "Iluminação com técnica e cuidado.",
+          "msg": "Olá! Vi o site e quero saber sobre mechas e luzes."
+        },
+        {
+          "nome": "Escova",
+          "desc": "Lisa, modelada ou com volume.",
+          "msg": "Olá! Vi o site e quero agendar uma escova."
+        },
+        {
+          "nome": "Tratamentos",
+          "desc": "Hidratação, nutrição e reconstrução.",
+          "msg": "Olá! Vi o site e quero saber sobre os tratamentos."
+        },
+        {
+          "nome": "Penteados",
+          "desc": "Para festas, formaturas e casamentos.",
+          "msg": "Olá! Vi o site e quero agendar um penteado."
+        }
+      ],
+      "sobre_titulo": "Um studio de confiança no Avaí.",
+      "sobre_texto": "Aqui entra a apresentação do studio: quem atende, a experiência, as técnicas preferidas e o cuidado que faz cada cliente voltar. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "4,9 no Google",
+          "Nota média em 57 avaliações."
+        ],
+        [
+          "No Avaí",
+          "Na Rua 28 de Agosto, em Guaramirim."
+        ],
+        [
+          "Sem complicação",
+          "Horário marcado pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "salao/hero.jpg",
+          "alt": "Cabelo castanho com cachos modelados",
+          "legenda": "Cachos"
+        },
+        {
+          "arquivo": "salao/hero2.jpg",
+          "alt": "Escova com cabelo loiro em movimento",
+          "legenda": "Escova"
+        },
+        {
+          "arquivo": "salao/g1.jpg",
+          "alt": "Cabeleireira atendendo uma cliente no salão",
+          "legenda": "Atendimento"
+        },
+        {
+          "arquivo": "salao/g2.jpg",
+          "alt": "Corte de cabelo longo na tesoura",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "salao/g3.jpg",
+          "alt": "Cabelo com mechas sendo modelado",
+          "legenda": "Mechas"
+        },
+        {
+          "arquivo": "salao/g4.jpg",
+          "alt": "Ambiente de salão com espelhos iluminados",
+          "legenda": "O studio"
+        },
+        {
+          "arquivo": "salao/g5.jpg",
+          "alt": "Escova modelada com secador",
+          "legenda": "Finalização"
+        }
+      ],
+      "horarios": null,
+      "final": "Reserve um horário para você."
+    },
+    {
+      "slug": "barbearia-setter",
+      "estilo": "clube",
+      "segmento": "barbearia",
+      "nome": "Barbearia Setter",
+      "nome_curto": "Setter",
+      "tipo": "Barbearia",
+      "whatsapp": "47996243004",
+      "endereco": "R. Gerônimo Correa, 2-230",
+      "bairro": "Centro",
+      "instagram": null,
+      "nota": "4,9",
+      "avaliacoes": 55,
+      "titulo_a": "O corte de sempre,",
+      "titulo_b": "do jeito certo.",
+      "descricao_meta": "Barbearia Setter no Centro de Guaramirim/SC. Corte, barba e acabamento, nota 4,9 no Google. Agende pelo WhatsApp.",
+      "lead": "Na Rua Gerônimo Correa, Centro de Guaramirim. Corte e barba com o capricho de sempre e agendamento rápido pelo WhatsApp.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Cliente fiel é o melhor elogio.",
+      "sobre_texto": "Aqui entra a história da Setter: quem atende, desde quando e o que faz o cliente voltar. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 4,9",
+          "Com 55 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua Gerônimo Correa, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-14.jpg",
+          "alt": "Barba aparada na tesoura, em preto e branco",
+          "legenda": "Barba"
+        },
+        {
+          "arquivo": "pool/b-12.jpg",
+          "alt": "Navalha e pincel de barbear",
+          "legenda": "Navalha"
+        },
+        {
+          "arquivo": "pool/b-09.jpg",
+          "alt": "Cadeira de barbeiro vintage em uma sala com quadros",
+          "legenda": "A cadeira"
+        },
+        {
+          "arquivo": "pool/b-11.jpg",
+          "alt": "Máquinas, escova e tesoura sobre a bancada",
+          "legenda": "Ferramentas"
+        },
+        {
+          "arquivo": "pool/b-08.jpg",
+          "alt": "Cadeira de barbeiro antiga perto de uma porta com luz do sol",
+          "legenda": "Clássico"
+        },
+        {
+          "arquivo": "pool/b-18.jpg",
+          "alt": "Barbeiro penteando o cabelo do cliente",
+          "legenda": "Penteado"
+        }
+      ],
+      "horarios": null,
+      "final": "Reserve sua cadeira."
+    },
+    {
+      "slug": "cayros",
+      "estilo": "cartaz",
+      "segmento": "barbearia",
+      "nome": "Cayrós Barbearia",
+      "nome_curto": "Cayrós",
+      "tipo": "Barbearia",
+      "whatsapp": "47992823701",
+      "endereco": "R. 28 de Agosto, 1113",
+      "bairro": "Centro",
+      "instagram": null,
+      "nota": "4,9",
+      "avaliacoes": 78,
+      "titulo_a": "Tradição na navalha,",
+      "titulo_b": "estilo no corte.",
+      "descricao_meta": "Cayrós Barbearia no Centro de Guaramirim/SC. Corte, barba e acabamento, nota 4,9 no Google. Agende pelo WhatsApp.",
+      "lead": "Corte, barba e acabamento caprichado na Rua 28 de Agosto, Centro de Guaramirim. Agende pelo WhatsApp.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Navalha afiada, conversa boa.",
+      "sobre_texto": "Aqui entra a história da Cayrós: quem são os barbeiros, o estilo da casa e o que faz o cliente voltar. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 4,9",
+          "Com 78 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua 28 de Agosto, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-13.jpg",
+          "alt": "Barba sendo feita na navalha",
+          "legenda": "Navalha"
+        },
+        {
+          "arquivo": "pool/b-11.jpg",
+          "alt": "Máquinas, escova e tesoura sobre a bancada",
+          "legenda": "Ferramentas"
+        },
+        {
+          "arquivo": "pool/b-10.jpg",
+          "alt": "Barbearia com cadeiras de couro e luz dourada",
+          "legenda": "O espaço"
+        },
+        {
+          "arquivo": "pool/b-03.jpg",
+          "alt": "Barbeiro fazendo o acabamento na nuca do cliente",
+          "legenda": "Acabamento"
+        },
+        {
+          "arquivo": "pool/b-17.jpg",
+          "alt": "Barbeiro de luvas cortando cabelo com pente e tesoura",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-20.jpg",
+          "alt": "Máquinas de corte organizadas em uma prateleira",
+          "legenda": "Máquinas"
+        }
+      ],
+      "horarios": null,
+      "final": "Puxa a cadeira."
+    },
+    {
+      "slug": "new-look",
+      "estilo": "urbano",
+      "segmento": "barbearia",
+      "nome": "Barbearia New Look",
+      "nome_curto": "New Look",
+      "tipo": "Barbearia",
+      "whatsapp": "47992529350",
+      "endereco": "R. Gerônimo Correa, 636",
+      "bairro": "Centro",
+      "instagram": "https://www.instagram.com/newlook_barbearia/",
+      "nota": "4,9",
+      "avaliacoes": 46,
+      "titulo_a": "Visual novo,",
+      "titulo_b": "toda semana.",
+      "descricao_meta": "Barbearia New Look no Centro de Guaramirim/SC. Corte, degradê e barba, nota 4,9 no Google. Agende pelo WhatsApp.",
+      "lead": "Degradê, corte e barba na Rua Gerônimo Correa, Centro de Guaramirim. Chega, senta e sai com o visual em dia.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Seu visual, sempre em dia.",
+      "sobre_texto": "Aqui entra a apresentação da New Look: a equipe, os estilos que mais saem e o clima da casa. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 4,9",
+          "Com 46 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua Gerônimo Correa, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-19.jpg",
+          "alt": "Homem de perfil com barba cheia e cabelo degradê",
+          "legenda": "Estilo"
+        },
+        {
+          "arquivo": "pool/b-05.jpg",
+          "alt": "Barbeiro fazendo degradê na máquina",
+          "legenda": "Degradê"
+        },
+        {
+          "arquivo": "pool/b-16.jpg",
+          "alt": "Cadeiras de barbeiro pretas e douradas",
+          "legenda": "Cadeiras"
+        },
+        {
+          "arquivo": "pool/b-01.jpg",
+          "alt": "Cliente visto de cima durante um corte com risca lateral",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-18.jpg",
+          "alt": "Barbeiro penteando o cabelo do cliente",
+          "legenda": "Penteado"
+        },
+        {
+          "arquivo": "pool/b-20.jpg",
+          "alt": "Máquinas de corte organizadas em uma prateleira",
+          "legenda": "Máquinas"
+        }
+      ],
+      "horarios": null,
+      "final": "Bora mudar o visual?"
+    },
+    {
+      "slug": "pitagoras",
+      "estilo": "geometria",
+      "segmento": "barbearia",
+      "nome": "Pitágoras Barbearia",
+      "nome_curto": "Pitágoras",
+      "tipo": "Barbearia",
+      "whatsapp": "47992830034",
+      "endereco": "R. 28 de Agosto, 1800 · Sala 01",
+      "bairro": "Centro",
+      "instagram": null,
+      "nota": "4,9",
+      "avaliacoes": 88,
+      "titulo_a": "Corte na medida",
+      "titulo_b": "exata.",
+      "descricao_meta": "Pitágoras Barbearia no Centro de Guaramirim/SC. Corte e barba com precisão, nota 4,9 no Google. Agende pelo WhatsApp.",
+      "lead": "Na Pitágoras, cada corte é feito com precisão. Barbearia no Centro de Guaramirim com agendamento direto pelo WhatsApp.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Precisão é método.",
+      "sobre_texto": "Aqui entra a apresentação da Pitágoras: quem atende, como trabalha e por que o detalhe importa. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 4,9",
+          "Com 88 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua 28 de Agosto, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-04.jpg",
+          "alt": "Corte na tesoura, visto de perto",
+          "legenda": "Tesoura"
+        },
+        {
+          "arquivo": "pool/b-11.jpg",
+          "alt": "Máquinas, escova e tesoura sobre a bancada",
+          "legenda": "Ferramentas"
+        },
+        {
+          "arquivo": "pool/b-20.jpg",
+          "alt": "Máquinas de corte organizadas em uma prateleira",
+          "legenda": "Máquinas"
+        },
+        {
+          "arquivo": "pool/b-17.jpg",
+          "alt": "Barbeiro de luvas cortando cabelo com pente e tesoura",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-01.jpg",
+          "alt": "Cliente visto de cima durante um corte com risca lateral",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-15.jpg",
+          "alt": "Interior de barbearia com várias cadeiras",
+          "legenda": "O salão"
+        },
+        {
+          "arquivo": "pool/b-12.jpg",
+          "alt": "Navalha e pincel de barbear",
+          "legenda": "Navalha"
+        }
+      ],
+      "horarios": null,
+      "final": "Marque o seu horário."
+    },
+    {
+      "slug": "status-barbearia",
+      "estilo": "noturno",
+      "segmento": "barbearia",
+      "nome": "Status Cabeleireiros & Cia - Barbearia",
+      "nome_curto": "Status",
+      "tipo": "Barbearia",
+      "whatsapp": "47999372415",
+      "endereco": "R. Vinte e Oito de Agosto, 1261",
+      "bairro": "Centro",
+      "instagram": "https://www.instagram.com/statuscabeleireirosbarbearia/",
+      "nota": "4,8",
+      "avaliacoes": 118,
+      "titulo_a": "Estilo que dá",
+      "titulo_b": "status.",
+      "descricao_meta": "Status Cabeleireiros & Cia - Barbearia no Centro de Guaramirim/SC. Corte, barba e cuidado masculino, nota 4,8 no Google. Agende pelo WhatsApp.",
+      "lead": "Corte, barba e cuidado masculino no Centro de Guaramirim. Escolha seu horário pelo WhatsApp em menos de um minuto.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Cuidado de alto padrão, no Centro.",
+      "sobre_texto": "Aqui entra a história da Status: a equipe, o ambiente e o padrão de atendimento. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 4,8",
+          "Com 118 avaliações de clientes no Google."
+        ],
+        [
+          "No Centro",
+          "Na Rua 28 de Agosto, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-10.jpg",
+          "alt": "Barbearia com cadeiras de couro e luz dourada",
+          "legenda": "O espaço"
+        },
+        {
+          "arquivo": "pool/b-01.jpg",
+          "alt": "Cliente visto de cima durante um corte com risca lateral",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-13.jpg",
+          "alt": "Barba sendo feita na navalha",
+          "legenda": "Navalha"
+        },
+        {
+          "arquivo": "pool/b-06.jpg",
+          "alt": "Barbeiro acertando a barba de um cliente com tesoura",
+          "legenda": "Barba"
+        },
+        {
+          "arquivo": "pool/b-14.jpg",
+          "alt": "Barba aparada na tesoura, em preto e branco",
+          "legenda": "Barba"
+        },
+        {
+          "arquivo": "pool/b-19.jpg",
+          "alt": "Homem de perfil com barba cheia e cabelo degradê",
+          "legenda": "Estilo"
+        },
+        {
+          "arquivo": "pool/b-12.jpg",
+          "alt": "Navalha e pincel de barbear",
+          "legenda": "Navalha"
+        },
+        {
+          "arquivo": "pool/b-16.jpg",
+          "alt": "Cadeiras de barbeiro pretas e douradas",
+          "legenda": "Cadeiras"
+        },
+        {
+          "arquivo": "pool/b-15.jpg",
+          "alt": "Interior de barbearia com várias cadeiras",
+          "legenda": "O salão"
+        },
+        {
+          "arquivo": "pool/b-08.jpg",
+          "alt": "Cadeira de barbeiro antiga perto de uma porta com luz do sol",
+          "legenda": "Clássico"
+        }
+      ],
+      "horarios": null,
+      "final": "Seu horário, seu status."
+    },
+    {
+      "slug": "tiagao-barbershop",
+      "estilo": "bairro",
+      "segmento": "barbearia",
+      "nome": "Barbearia Guamiranga - Tiagão Barbershop",
+      "nome_curto": "Tiagão",
+      "tipo": "Barbershop",
+      "whatsapp": "47997221754",
+      "endereco": "R. Estanislau Vick, 7597",
+      "bairro": "Guamiranga",
+      "instagram": "https://www.instagram.com/tiagao_barbershop_",
+      "nota": "5,0",
+      "avaliacoes": 83,
+      "titulo_a": "A barbearia do",
+      "titulo_b": "Guamiranga.",
+      "descricao_meta": "Tiagão Barbershop no Guamiranga, Guaramirim/SC. Corte e barba perto de casa, nota 5,0 no Google. Agende pelo WhatsApp.",
+      "lead": "Corte e barba de respeito, perto de casa, na Rua Estanislau Vick. Nota 5,0 no Google e agendamento pelo WhatsApp.",
+      "servicos": [
+        {
+          "nome": "Corte masculino",
+          "desc": "Tesoura ou máquina, do clássico ao degradê."
+        },
+        {
+          "nome": "Barba",
+          "desc": "Toalha quente, navalha e finalização."
+        },
+        {
+          "nome": "Corte + barba",
+          "desc": "O combo completo para sair renovado."
+        },
+        {
+          "nome": "Corte infantil",
+          "desc": "Paciência e capricho para os pequenos."
+        },
+        {
+          "nome": "Sobrancelha",
+          "desc": "Alinhamento na navalha."
+        },
+        {
+          "nome": "Pigmentação",
+          "desc": "Preenchimento para barba e cabelo."
+        }
+      ],
+      "sobre_titulo": "Perto de casa, do jeito que você gosta.",
+      "sobre_texto": "Aqui entra a história do Tiagão: como a barbearia começou no bairro, quem atende e o que faz a vizinhança voltar. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "Nota 5,0",
+          "Com 83 avaliações de clientes no Google."
+        ],
+        [
+          "No Guamiranga",
+          "Na Rua Estanislau Vick, fácil de chegar."
+        ],
+        [
+          "Agenda rápida",
+          "Horário marcado direto pelo WhatsApp."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/b-17.jpg",
+          "alt": "Barbeiro de luvas cortando cabelo com pente e tesoura",
+          "legenda": "Corte"
+        },
+        {
+          "arquivo": "pool/b-05.jpg",
+          "alt": "Barbeiro fazendo degradê na máquina",
+          "legenda": "Degradê"
+        },
+        {
+          "arquivo": "pool/b-03.jpg",
+          "alt": "Barbeiro fazendo o acabamento na nuca do cliente",
+          "legenda": "Acabamento"
+        },
+        {
+          "arquivo": "pool/b-09.jpg",
+          "alt": "Cadeira de barbeiro vintage em uma sala com quadros",
+          "legenda": "A cadeira"
+        },
+        {
+          "arquivo": "pool/b-18.jpg",
+          "alt": "Barbeiro penteando o cabelo do cliente",
+          "legenda": "Penteado"
+        },
+        {
+          "arquivo": "pool/b-20.jpg",
+          "alt": "Máquinas de corte organizadas em uma prateleira",
+          "legenda": "Máquinas"
+        },
+        {
+          "arquivo": "pool/b-11.jpg",
+          "alt": "Máquinas, escova e tesoura sobre a bancada",
+          "legenda": "Ferramentas"
+        },
+        {
+          "arquivo": "pool/b-06.jpg",
+          "alt": "Barbeiro acertando a barba de um cliente com tesoura",
+          "legenda": "Barba"
+        },
+        {
+          "arquivo": "pool/b-15.jpg",
+          "alt": "Interior de barbearia com várias cadeiras",
+          "legenda": "O salão"
+        }
+      ],
+      "horarios": null,
+      "final": "Chega mais."
+    },
+    {
+      "slug": "crespos-e-cachos",
+      "estilo": "organico",
+      "segmento": "salao",
+      "schema_tipo": "HairSalon",
+      "nome": "Studio Crespos e Cachos Jenifer Silva",
+      "nome_curto": "Crespos e Cachos",
+      "tipo": "Studio de cachos",
+      "whatsapp": "47992389087",
+      "endereco": "R. 28 de Agosto, 1818 · Sala 07",
+      "bairro": "Centro",
+      "instagram": null,
+      "nota": "4,8",
+      "avaliacoes": 53,
+      "titulo_a": "Seus cachos,",
+      "titulo_b": "do seu jeito.",
+      "descricao_meta": "Studio Crespos e Cachos Jenifer Silva no Centro de Guaramirim/SC. Especialista em cabelos crespos e cacheados, nota 4,8 no Google. Agende pelo WhatsApp.",
+      "lead": "Especialista em cabelos crespos e cacheados no Centro de Guaramirim. Corte, tratamento e finalização que respeitam a sua textura.",
+      "servicos": [
+        {
+          "nome": "Corte para cachos",
+          "desc": "Corte pensado para o formato e o volume dos seus cachos.",
+          "msg": "Olá! Vi o site e quero agendar um corte para cachos."
+        },
+        {
+          "nome": "Hidratação",
+          "desc": "Devolve a água e o brilho dos fios.",
+          "msg": "Olá! Vi o site e quero agendar uma hidratação."
+        },
+        {
+          "nome": "Nutrição",
+          "desc": "Repõe óleos e deixa os cachos macios.",
+          "msg": "Olá! Vi o site e quero agendar uma nutrição."
+        },
+        {
+          "nome": "Reconstrução",
+          "desc": "Força para fios danificados.",
+          "msg": "Olá! Vi o site e quero saber sobre reconstrução."
+        },
+        {
+          "nome": "Finalização",
+          "desc": "Definição e volume na medida certa.",
+          "msg": "Olá! Vi o site e quero agendar uma finalização."
+        },
+        {
+          "nome": "Transição capilar",
+          "desc": "Acompanhamento para voltar ao natural.",
+          "msg": "Olá! Vi o site e quero saber sobre transição capilar."
+        }
+      ],
+      "sobre_titulo": "Cacho não se domina. Se entende.",
+      "sobre_texto": "Aqui entra a apresentação da Jenifer e do studio: a formação, as técnicas e o cuidado com cada textura. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "4,8 no Google",
+          "Nota média em 53 avaliações."
+        ],
+        [
+          "Especialista",
+          "Só cabelos crespos e cacheados."
+        ],
+        [
+          "No Centro",
+          "Rua 28 de Agosto, sala 07."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/c-02.jpg",
+          "alt": "Mulher de cabelo crespo volumoso",
+          "legenda": "Volume"
+        },
+        {
+          "arquivo": "pool/c-06.jpg",
+          "alt": "Mulher com cabelo afro, de frente",
+          "legenda": "Afro"
+        },
+        {
+          "arquivo": "pool/c-07.jpg",
+          "alt": "Mãos trançando o cabelo",
+          "legenda": "Tranças"
+        },
+        {
+          "arquivo": "pool/c-03.jpg",
+          "alt": "Duas mulheres com cabelos crespos",
+          "legenda": "Textura"
+        },
+        {
+          "arquivo": "pool/c-05.jpg",
+          "alt": "Cabelo cacheado cobrindo o rosto",
+          "legenda": "Cachos"
+        }
+      ],
+      "horarios": null,
+      "final": "Vem cuidar dos seus cachos."
+    },
+    {
+      "slug": "greicy-designer",
+      "estilo": "revista",
+      "segmento": "salao",
+      "schema_tipo": "BeautySalon",
+      "nome": "Greicy designer",
+      "nome_curto": "Greicy",
+      "tipo": "Design de sobrancelhas e cílios",
+      "whatsapp": "47996356295",
+      "endereco": "R. Genoveva Piseta, 33",
+      "bairro": "Centro",
+      "instagram": "https://www.instagram.com/greicy_designer",
+      "nota": "5,0",
+      "avaliacoes": 50,
+      "titulo_a": "Beleza nos",
+      "titulo_b": "detalhes.",
+      "descricao_meta": "Greicy Designer no Centro de Guaramirim/SC. Design de sobrancelhas e cílios, nota 5,0 no Google. Agende pelo WhatsApp.",
+      "lead": "Design de sobrancelhas e cílios no Centro de Guaramirim. Um olhar feito sob medida para o seu rosto.",
+      "servicos": [
+        {
+          "nome": "Design de sobrancelhas",
+          "desc": "Desenho personalizado para o formato do seu rosto.",
+          "msg": "Olá! Vi o site e quero agendar um design de sobrancelhas."
+        },
+        {
+          "nome": "Design com henna",
+          "desc": "Preenchimento que dá definição por mais dias.",
+          "msg": "Olá! Vi o site e quero agendar design com henna."
+        },
+        {
+          "nome": "Brow lamination",
+          "desc": "Fios alinhados e efeito volumoso.",
+          "msg": "Olá! Vi o site e quero saber sobre brow lamination."
+        },
+        {
+          "nome": "Lash lifting",
+          "desc": "Curvatura natural para os seus cílios.",
+          "msg": "Olá! Vi o site e quero saber sobre lash lifting."
+        },
+        {
+          "nome": "Extensão de cílios",
+          "desc": "Volume e alongamento sob medida.",
+          "msg": "Olá! Vi o site e quero saber sobre extensão de cílios."
+        },
+        {
+          "nome": "Depilação facial",
+          "desc": "Acabamento delicado no rosto.",
+          "msg": "Olá! Vi o site e quero agendar depilação facial."
+        }
+      ],
+      "sobre_titulo": "Um olhar feito sob medida.",
+      "sobre_texto": "Aqui entra a apresentação da Greicy: a formação, as técnicas preferidas e o cuidado em cada atendimento. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "5,0 no Google",
+          "Nota média em 50 avaliações."
+        ],
+        [
+          "No Centro",
+          "Rua Genoveva Piseta, 33."
+        ],
+        [
+          "Pelo WhatsApp",
+          "Horário marcado sem complicação."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/e-01.jpg",
+          "alt": "Olho castanho com sobrancelha definida, de perto",
+          "legenda": "Olhar"
+        },
+        {
+          "arquivo": "pool/e-03.jpg",
+          "alt": "Profissional fazendo o design de sobrancelha de uma cliente",
+          "legenda": "Design"
+        },
+        {
+          "arquivo": "pool/e-04.jpg",
+          "alt": "Aplicação de extensão de cílios com pinça",
+          "legenda": "Cílios"
+        },
+        {
+          "arquivo": "pool/e-02.jpg",
+          "alt": "Olho e sobrancelha de perto",
+          "legenda": "Sobrancelha"
+        },
+        {
+          "arquivo": "pool/e-07.jpg",
+          "alt": "Pinça sobre bandeja de cílios",
+          "legenda": "Detalhe"
+        },
+        {
+          "arquivo": "pool/e-05.jpg",
+          "alt": "Cliente durante aplicação de cílios",
+          "legenda": "Extensão"
+        },
+        {
+          "arquivo": "pool/e-06.jpg",
+          "alt": "Profissional desenhando a sobrancelha da cliente",
+          "legenda": "Atendimento"
+        }
+      ],
+      "horarios": null,
+      "final": "Agende o seu horário."
+    },
+    {
+      "slug": "andrea-patricia",
+      "estilo": "spa",
+      "segmento": "salao",
+      "schema_tipo": "BeautySalon",
+      "nome": "Salão de Depilação - Andrea Patricia",
+      "nome_curto": "Andrea Patricia",
+      "tipo": "Depilação",
+      "whatsapp": "47984122044",
+      "endereco": "R. Oscar Setter",
+      "bairro": "Beira Rio",
+      "instagram": "https://www.instagram.com/depiandreapatricia/",
+      "nota": "5,0",
+      "avaliacoes": 83,
+      "titulo_a": "Pele lisinha,",
+      "titulo_b": "atendimento com carinho.",
+      "descricao_meta": "Salão de Depilação Andrea Patricia no Beira Rio, Guaramirim/SC. Depilação com cera, nota 5,0 no Google. Agende pelo WhatsApp.",
+      "lead": "Depilação com cera no Beira Rio, em Guaramirim, com cuidado e higiene em cada atendimento. Agende seu horário pelo WhatsApp.",
+      "servicos": [
+        {
+          "nome": "Pernas inteiras",
+          "desc": "Da coxa ao tornozelo.",
+          "msg": "Olá! Vi o site e quero agendar depilação das pernas."
+        },
+        {
+          "nome": "Meia perna",
+          "desc": "Do joelho para baixo.",
+          "msg": "Olá! Vi o site e quero agendar depilação de meia perna."
+        },
+        {
+          "nome": "Axilas",
+          "desc": "Rápida e com cuidado.",
+          "msg": "Olá! Vi o site e quero agendar depilação das axilas."
+        },
+        {
+          "nome": "Virilha",
+          "desc": "Com toda a discrição.",
+          "msg": "Olá! Vi o site e quero agendar depilação da virilha."
+        },
+        {
+          "nome": "Buço e rosto",
+          "desc": "Acabamento delicado no rosto.",
+          "msg": "Olá! Vi o site e quero agendar depilação do rosto."
+        },
+        {
+          "nome": "Depilação masculina",
+          "desc": "Costas, peito e outras áreas.",
+          "msg": "Olá! Vi o site e quero saber sobre depilação masculina."
+        }
+      ],
+      "sobre_titulo": "Cuidado, higiene e carinho.",
+      "sobre_texto": "Aqui entra a apresentação da Andrea: a experiência, os cuidados com higiene e o que torna o atendimento tranquilo. Na versão final, este texto é escrito junto com vocês.",
+      "diferenciais": [
+        [
+          "5,0 no Google",
+          "Nota média em 83 avaliações."
+        ],
+        [
+          "Beira Rio",
+          "Na Rua Oscar Setter, Guaramirim."
+        ],
+        [
+          "Higiene",
+          "Material e cuidado em cada atendimento."
+        ]
+      ],
+      "fotos": [
+        {
+          "arquivo": "pool/p-04.jpg",
+          "alt": "Mulher aplicando creme na perna",
+          "legenda": "Pele"
+        },
+        {
+          "arquivo": "pool/p-03.jpg",
+          "alt": "Produtos de cuidado com a pele e escova de madeira",
+          "legenda": "Cuidado"
+        },
+        {
+          "arquivo": "pool/p-07.jpg",
+          "alt": "Mãos aplicando loção",
+          "legenda": "Higiene"
+        },
+        {
+          "arquivo": "pool/p-05.jpg",
+          "alt": "Pote de cera com a cera escorrendo",
+          "legenda": "Cera"
+        }
+      ],
+      "horarios": null,
+      "final": "Agende e sinta a diferença."
+    }
+  ]
+}

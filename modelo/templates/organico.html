@@ -1,0 +1,218 @@
+{% extends '_base.html' %}
+{% import '_comum.html' as c %}
+{% block theme %}#f5ecdf{% endblock %}
+{% block favicon %}%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23d69a2d'/%3E%3Cpath d='M16 8a8 8 0 1 0 8 8 5 5 0 1 0-5 5 2.5 2.5 0 1 0-2.5-2.5' fill='none' stroke='%233a2417' stroke-width='2.2'/%3E%3C/svg%3E{% endblock %}
+{% block css %}
+:root{--bg:#f5ecdf;--bg2:#efe1cd;--choc:#3a2417;--choc2:#5a3a26;--mus:#d69a2d;--mus2:#f0c46a;--ter:#a8502a;--muted:#6a5244;--serif:"Young Serif",Georgia,serif;--sans:"Outfit",system-ui,sans-serif;--ease:cubic-bezier(.45,.05,.25,1)}
+body{background:var(--bg);color:var(--choc);font:400 1.06rem/1.65 var(--sans)}
+:focus-visible{outline:3px solid var(--ter);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem)}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+.pre{display:inline-block;font-size:.82rem;font-weight:600;letter-spacing:.06em;background:var(--bg2);border-radius:999px;padding:.35rem .9rem}
+.preview-bar{background:var(--choc);color:var(--bg)}
+/* menu flutuante em cápsula */
+.top{position:sticky;top:12px;z-index:50;display:flex;justify-content:center;padding:0 12px;margin-top:12px}
+.capsule{display:flex;align-items:center;gap:1.4rem;background:rgba(255,250,242,.92);backdrop-filter:blur(10px);border-radius:999px;padding:.45rem .45rem .45rem 1.4rem;box-shadow:0 10px 30px rgba(58,36,23,.12);max-width:100%}
+.capsule .logo{font:400 1.2rem/1 var(--serif);text-decoration:none;white-space:nowrap}
+.capsule nav{display:flex;gap:1.1rem;font-weight:500;font-size:.95rem}
+.capsule nav a{text-decoration:none;position:relative}
+.capsule nav a::after{content:"";position:absolute;left:50%;bottom:-4px;width:5px;height:5px;border-radius:50%;background:var(--mus);transform:translateX(-50%) scale(0);transition:transform .3s}
+.capsule nav a:hover::after{transform:translateX(-50%) scale(1)}
+.menu-btn{display:none}
+@media (max-width:860px){.capsule{width:100%;justify-content:space-between}.capsule nav,.capsule .pill{display:none}.menu-btn{display:inline-flex}}
+.panel{position:fixed;inset:12px;z-index:70;background:var(--choc);color:var(--bg);border-radius:32px;padding:1.4rem;display:flex;flex-direction:column;transform:scale(.9);opacity:0;visibility:hidden;transition:transform .5s var(--ease),opacity .4s,visibility 0s .5s}
+.panel.open{transform:none;opacity:1;visibility:visible;transition:transform .5s var(--ease),opacity .4s}
+.panel [data-menu-close]{align-self:flex-end;background:var(--bg);color:var(--choc)}
+.panel nav{display:flex;flex-direction:column;gap:.3rem;margin-top:2rem}
+.panel nav a{font:400 2.4rem/1.2 var(--serif);text-decoration:none}
+.panel .pill{margin-top:auto;background:var(--mus);color:var(--choc);justify-content:center}
+/* cápsula grossa com ícone girando */
+.pill{display:inline-flex;align-items:center;gap:.8rem;min-height:54px;padding:0 .5rem 0 1.5rem;border-radius:999px;background:var(--choc);color:var(--bg);text-decoration:none;font-weight:600;border:0;cursor:pointer;transition:background .3s}
+.pill .ic{width:42px;height:42px;border-radius:50%;background:var(--mus);color:var(--choc);display:grid;place-items:center;transition:transform .6s var(--ease)}
+.pill .ic svg{width:20px;height:20px}
+.pill:hover{background:var(--choc2)}.pill:hover .ic{transform:rotate(360deg)}
+.pill.light{background:#fffaf2;color:var(--choc)}.pill.light .ic{background:var(--choc);color:var(--bg)}
+.pill.sm{min-height:46px;padding-left:1.1rem;font-size:.94rem}.pill.sm .ic{width:36px;height:36px}
+.pill.only{padding:0 1.4rem}
+.ul{font-weight:600;text-decoration:underline;text-decoration-color:var(--mus);text-decoration-thickness:3px;text-underline-offset:6px;min-height:44px;display:inline-flex;align-items:center}
+/* hero central em círculo */
+.hero{text-align:center;padding-top:clamp(2.4rem,6vw,4rem);padding-bottom:clamp(3rem,7vw,5rem);position:relative}
+.h1{font-size:clamp(3rem,8vw,6.6rem);line-height:1;max-width:14ch;margin:1rem auto 0}
+.h1 em{font-style:normal;color:var(--ter)}
+.orb{position:relative;width:min(460px,78vw);aspect-ratio:1;margin:clamp(1.8rem,4vw,2.8rem) auto 0}
+.orb .ph{position:absolute;inset:9%;border-radius:50%}
+.orb .ph figcaption{display:none}
+.curls{position:absolute;inset:0;width:100%;height:100%;animation:turn 60s linear infinite}
+.curls path{fill:none;stroke:var(--mus);stroke-width:2.2;stroke-linecap:round}
+@keyframes turn{to{transform:rotate(360deg)}}
+.chip{position:absolute;background:#fffaf2;border-radius:999px;padding:.55rem 1rem;box-shadow:0 10px 26px rgba(58,36,23,.14);font-size:.9rem;font-weight:500;display:flex;align-items:center;gap:.5rem;text-decoration:none;animation:float 6s var(--ease) infinite alternate}
+.chip b{font:400 1.3rem/1 var(--serif)}
+.chip svg{width:16px;color:var(--mus)}
+.chip.c1{left:-8%;top:18%}.chip.c2{right:-10%;bottom:20%;animation-delay:-3s}
+@keyframes float{to{transform:translateY(-12px)}}
+@media (max-width:560px){.chip.c1{left:-2%;top:2%}.chip.c2{right:-2%;bottom:2%}}
+.hero .lead{max-width:34rem;margin:1.4rem auto 1.8rem;color:var(--muted)}
+.hero .ill{font-size:.76rem;color:var(--muted);margin-top:.6rem}
+.row{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:center}
+/* seções */
+section{padding:clamp(4rem,9vw,7rem) 0}
+.h2{font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1.04}
+.h2 em{font-style:normal;color:var(--ter)}
+.head{text-align:center;max-width:40rem;margin:0 auto clamp(2.4rem,5vw,3.6rem)}
+.head p{color:var(--muted);margin-top:1rem}
+/* serviços em bolhas */
+.blobs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.6vw,2rem)}
+.blob{background:#fffaf2;padding:clamp(1.8rem,3vw,2.4rem) clamp(1.4rem,2.6vw,2rem);display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:58% 42% 52% 48%/46% 54% 46% 54%;min-height:280px;justify-content:center;transition:border-radius 1.2s var(--ease),background .4s,transform .5s var(--ease)}
+.blob:nth-child(3n+2){background:var(--mus2);border-radius:44% 56% 40% 60%/58% 42% 58% 42%}
+.blob:nth-child(3n){background:var(--bg2);border-radius:52% 48% 60% 40%/40% 60% 44% 56%}
+.blob:hover{border-radius:50%;transform:rotate(-2deg)}
+.blob h3{font:400 1.55rem/1.15 var(--serif)}
+.blob p{color:var(--muted);margin:.5rem 0 1rem;max-width:22ch}
+.blob:nth-child(3n+2) p{color:var(--choc2)}
+@media (max-width:900px){.blobs{grid-template-columns:1fr 1fr}}@media (max-width:560px){.blobs{grid-template-columns:1fr}.blob{min-height:230px}}
+.note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:1.6rem}
+/* galeria de formas */
+.shapes{display:grid;grid-template-columns:1fr .8fr 1fr .8fr;gap:clamp(.8rem,2vw,1.4rem);align-items:center}
+.shapes .ph figcaption{position:absolute;left:50%;bottom:.8rem;transform:translateX(-50%);background:#fffaf2;font-size:.72rem;border-radius:999px;padding:.2rem .7rem;white-space:nowrap}
+.shapes .s1{aspect-ratio:1;border-radius:50%}
+.shapes .s2{aspect-ratio:1/2;border-radius:999px}
+.shapes .s3{aspect-ratio:3/4;border-radius:999px 999px 24px 24px}
+.shapes .s4{aspect-ratio:1/1.5;border-radius:40px}
+@media (max-width:760px){.shapes{grid-template-columns:1fr 1fr}}
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.about .shape{aspect-ratio:1;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--choc);color:var(--bg);display:grid;place-items:center;padding:12%;text-align:center}
+.about .shape p{font:400 clamp(1.6rem,3vw,2.4rem)/1.2 var(--serif)}
+.about .txt>p{color:var(--muted);margin:1.2rem 0 1.6rem}
+.about ul{display:flex;flex-wrap:wrap;gap:.6rem}
+.about li{background:#fffaf2;border-radius:999px;padding:.6rem 1.1rem;font-size:.95rem}
+.about li b{font-family:var(--serif);font-weight:400;margin-right:.3rem;color:var(--ter)}
+@media (max-width:860px){.about{grid-template-columns:1fr}.about .shape{max-width:420px;width:100%;margin:0 auto}}
+/* avaliação em forma orgânica */
+.rev{display:grid;grid-template-columns:auto 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.rblob{width:clamp(220px,28vw,320px);aspect-ratio:1;background:var(--mus);border-radius:63% 37% 54% 46%/55% 48% 52% 45%;display:grid;place-items:center;text-align:center;animation:morph 10s var(--ease) infinite alternate}
+@keyframes morph{to{border-radius:40% 60% 38% 62%/50% 40% 60% 50%}}
+.rblob b{display:block;font:400 clamp(4.4rem,9vw,6rem)/1 var(--serif)}
+.rblob .stars{display:flex;gap:3px;justify-content:center}.rblob svg{width:16px;height:16px}
+.rblob span{font-size:.84rem;font-weight:600}
+.rev p{color:var(--muted);margin:1rem 0 1.8rem;max-width:32rem}
+.rev .row{justify-content:flex-start}
+@media (max-width:760px){.rev{grid-template-columns:1fr;justify-items:center;text-align:center}.rev .row{justify-content:center}}
+/* contato */
+.box{background:#fffaf2;border-radius:36px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.box .pre{margin-bottom:.7rem}
+.box a{text-decoration-color:var(--mus);text-decoration-thickness:2px;text-underline-offset:4px}
+.hours{color:var(--muted)}
+.map{position:relative;height:380px;border-radius:36px;overflow:hidden;margin-top:1.2rem}
+.map-load{background:radial-gradient(circle at 30% 40%,var(--mus2),transparent 40%),radial-gradient(circle at 75% 70%,#e7cfae,transparent 45%),var(--bg2);color:var(--choc)}
+.map-load strong{font:400 2rem var(--serif)}
+.map iframe{filter:sepia(.35) saturate(.85)}
+.box .row{grid-column:1/-1;justify-content:flex-start}
+@media (max-width:860px){.box{grid-template-columns:1fr}.map{height:320px}}
+/* final + rodapé */
+.final{text-align:center;padding:clamp(4rem,9vw,6.5rem) 0}
+.final .h2{margin-bottom:1.8rem}
+footer{background:var(--choc);color:#e8d9c6;border-radius:40px 40px 0 0;padding:3.4rem 0 7rem;font-size:.95rem}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer .serif{font-size:2rem;color:var(--bg);margin-bottom:.6rem}
+footer h4{color:var(--mus2);font-weight:600;margin-bottom:.4rem}
+footer a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}footer a:hover{color:#fff}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--choc2)}
+@media (max-width:760px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
+.float-wa{animation:float 4s var(--ease) infinite alternate}
+/* entrada suave */
+.js [data-r]{opacity:0;transform:translateY(26px) scale(.98);transition-duration:1s;transition-timing-function:var(--ease)}
+.js [data-r].in{opacity:1;transform:none}
+.js .orb{opacity:0;transform:scale(.85) rotate(-10deg);transition:opacity 1.2s var(--ease),transform 1.4s var(--ease)}
+.ready .orb{opacity:1;transform:none}
+.capsule .menu-btn{display:none}@media (max-width:860px){.capsule .menu-btn{display:inline-flex}}
+{% endblock %}
+{% block page %}
+{{ c.preview_bar(n) }}
+<header class="top">
+ <div class="capsule">
+  <a class="logo" href="#inicio">{{ n.nome_curto }}</a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#sobre">O studio</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></nav>
+  <a class="pill sm" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar<span class="ic">{{ c.wa_icon() }}</span></a>
+  <button class="pill sm only menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+ </div>
+</header>
+<div class="panel" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+ <button class="pill sm only" type="button" data-menu-close>Fechar</button>
+ <nav><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#sobre">O studio</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></nav>
+ <a class="pill" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar pelo WhatsApp<span class="ic">{{ c.wa_icon() }}</span></a>
+</div>
+<main id="conteudo">
+<div class="hero wrap" id="inicio">
+ <span class="pre">{{ n.tipo }} · {{ n.bairro }} · {{ n.cidade }}/{{ n.uf }}</span>
+ <h1 class="serif h1">{{ c.sr(n.nome ~ ': ') }}{{ n.titulo_a }} <em>{{ n.titulo_b }}</em></h1>
+ <div class="orb">
+  <svg class="curls" viewBox="0 0 400 400" aria-hidden="true"><path d="M200 12a188 188 0 1 1-1 0"/><path d="M200 34c60 0 130 40 150 100" stroke-dasharray="2 12"/><path d="M60 300c-30-40-36-90-20-130" /><path d="M330 320c-20 22-50 40-80 48" stroke-dasharray="2 10"/></svg>
+  {{ c.foto(n, 0, '', True) }}
+  <a class="chip c1" href="#avaliacoes">{{ c.star() }}<b>{{ n.nota }}</b> {{ n.avaliacoes }} avaliações</a>
+  <span class="chip c2">Especialista em crespos e cachos</span>
+ </div>
+ <p class="ill">foto ilustrativa</p>
+ <p class="lead">{{ n.lead }}</p>
+ <div class="row"><a class="pill" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar pelo WhatsApp<span class="ic">{{ c.wa_icon() }}</span></a><a class="ul" href="#servicos">Ver serviços</a></div>
+</div>
+
+<section id="servicos" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><span class="pre">Serviços</span><h2 class="serif h2" style="margin-top:1rem" data-r>Cuidado para cada <em>curvatura</em></h2><p>Escolha o serviço e fale direto pelo WhatsApp. A mensagem já vai pronta.</p></div>
+  <div class="blobs">
+  {% for s in n.servicos %}
+   <article class="blob" data-r><h3>{{ s.nome }}</h3><p>{{ s.desc }}{% if s.preco %} · {{ s.preco }}{% endif %}</p><a class="pill sm light" href="{{ c.msg(n, s) }}" target="_blank" rel="noopener" aria-label="Agendar {{ s.nome }} pelo WhatsApp">Agendar<span class="ic">{{ c.arrow() }}</span></a></article>
+  {% endfor %}
+  </div>
+  <p class="note">Serviços de exemplo. Na versão final entram os serviços e valores reais.</p>
+ </div>
+</section>
+
+<section id="trabalhos" style="background:var(--bg2);border-radius:48px">
+ <div class="wrap">
+  <div class="head"><span class="pre">Trabalhos</span><h2 class="serif h2" style="margin-top:1rem" data-r>Textura é <em>identidade</em></h2><p>Na versão final, fotos das clientes do studio.</p></div>
+  <div class="shapes">{% for i in range(1,5) %}<div data-r>{{ c.foto(n, i, 's' ~ i) }}</div>{% endfor %}</div>
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap about">
+  <div class="shape" data-r><p>{{ n.sobre_titulo }}</p></div>
+  <div class="txt"><span class="pre">O studio</span><h2 class="serif h2" style="margin-top:1rem" data-r>Feito por quem <em>entende</em></h2><p data-r>{{ n.sobre_texto }}</p>
+   <ul>{% for d in n.diferenciais %}<li data-r><b>{{ d[0] }}</b>{{ d[1] }}</li>{% endfor %}</ul></div>
+ </div>
+</section>
+
+<section id="avaliacoes" style="padding-top:0">
+ <div class="wrap rev">
+  <div class="rblob" data-r><span><b>{{ n.nota }}</b>{{ c.stars(n) }}no Google</span></div>
+  <div><span class="pre">Avaliações</span><h2 class="serif h2" style="margin-top:1rem" data-r>Quem vem, <em>volta.</em></h2><p>{{ c.nota_texto(n, 'clientes') }} Os comentários estão no perfil do studio no Google.</p>
+   <div class="row"><a class="pill" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar<span class="ic">{{ c.wa_icon() }}</span></a><a class="ul" href="{{ n.maps_busca }}" target="_blank" rel="noopener">Ler no Google</a></div></div>
+ </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><span class="pre">Contato</span><h2 class="serif h2" style="margin-top:1rem" data-r>Vem <em>visitar</em></h2></div>
+  <div class="box" data-r>
+   <div><span class="pre">Endereço</span><p>{{ n.endereco }}<br>{{ n.bairro }} · {{ n.cidade }}/{{ n.uf }}</p></div>
+   <div><span class="pre">Contato</span><p><a href="{{ n.wa() }}" target="_blank" rel="noopener">WhatsApp {{ n.whatsapp_fmt }}</a><br><a href="tel:{{ n.tel }}">Ligar</a>{% if n.instagram %} · <a href="{{ n.instagram }}" target="_blank" rel="noopener">{{ c.insta(n) }}</a>{% endif %}</p></div>
+   <div><span class="pre">Horários</span>{{ c.horarios(n, 'A confirmar com o studio.') }}</div>
+   <div class="row"><a class="pill sm" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar<span class="ic">{{ c.wa_icon() }}</span></a><a class="ul" href="{{ n.maps_rota }}" target="_blank" rel="noopener">Abrir rota</a></div>
+  </div>
+  <div class="map">{{ c.mapa(n) }}</div>
+ </div>
+</section>
+
+<div class="final"><div class="wrap"><h2 class="serif h2" data-r>{{ n.final }}</h2><a class="pill" href="{{ n.wa() }}" target="_blank" rel="noopener">Agendar pelo WhatsApp<span class="ic">{{ c.wa_icon() }}</span></a></div></div>
+</main>
+<footer><div class="wrap">
+ <div class="fg">
+  <div><p class="serif">{{ n.nome }}</p><p>{{ n.endereco }} · {{ n.bairro }} · {{ n.cidade }}/{{ n.uf }}</p></div>
+  <div><h4>Navegar</h4><a href="#servicos">Serviços</a><br><a href="#trabalhos">Trabalhos</a><br><a href="#contato">Contato</a></div>
+  <div><h4>Contato</h4><a href="{{ n.wa() }}" target="_blank" rel="noopener">WhatsApp</a><br><a href="tel:{{ n.tel }}">{{ n.whatsapp_fmt }}</a></div>
+ </div>
+ <div class="legal"><span>© {{ n.nome }}</span>{{ c.legal(n) }}</div>
+</div></footer>
+{% endblock %}

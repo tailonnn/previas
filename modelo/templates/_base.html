@@ -1,0 +1,82 @@
+{% import '_comum.html' as c %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ n.nome }} · {{ n.tipo }} em {{ n.cidade }}/{{ n.uf }}</title>
+<meta name="description" content="{{ n.descricao_meta }}">
+<meta name="theme-color" content="{% block theme %}#ffffff{% endblock %}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ n.nome }} · {{ n.cidade }}/{{ n.uf }}">
+<meta property="og:description" content="{{ n.descricao_meta }}">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,{% block favicon %}%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='black'/%3E%3C/svg%3E{% endblock %}">
+<link rel="stylesheet" href="../fonts/{{ n.fontes_css }}">
+<script type="application/ld+json">{{ n.jsonld|safe }}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,figure,dl,dd,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;z-index:100;padding:.6rem 1rem;background:#000;color:#fff}.skip:focus{left:.5rem;top:.5rem}
+.ph{position:relative;overflow:hidden;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph-vazio{display:grid;place-items:center}
+.preview-bar{position:relative;z-index:60;text-align:center;font-size:.8rem;line-height:1.4;padding:.5rem 1rem}
+.preview-bar a{color:inherit;font-weight:600}
+.map-load{position:absolute;inset:0;width:100%;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.5rem;text-align:center}
+.map-load small{max-width:30ch;opacity:.8}
+.map-load{overflow:hidden;isolation:isolate}
+.map-load>*{position:relative;z-index:1}
+.map-load>.map-art{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.13;pointer-events:none}
+.map-load .addr{font-size:.9rem;max-width:32ch;line-height:1.4}
+.map-load .go{display:inline-flex;align-items:center;gap:.4em;font-size:.85rem;font-weight:600;padding:.55em 1.1em;border:1px solid currentColor;border-radius:999px;margin-top:.2rem}
+.map-load:hover .go,.map-load:focus-visible .go{background:currentColor}
+.map-load:hover .go span,.map-load:focus-visible .go span{filter:invert(1)}
+.map-load:focus-visible{outline:3px solid currentColor;outline-offset:-6px}
+
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.float-wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;width:58px;height:58px;display:grid;place-items:center;background:#25d366;color:#06260f;border-radius:50%;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.float-wa svg{width:28px;height:28px}
+.js [data-r]{transition-property:opacity,transform,filter,clip-path}
+{% block css %}{% endblock %}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+ .js [data-r]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+}
+</style>
+</head>
+<body{% block body_attr %}{% endblock %}>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+{% block page %}{% endblock %}
+{% block float %}<a class="float-wa" href="{{ n.wa() }}" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">{{ c.wa_icon() }}</a>{% endblock %}
+<script>
+(function(){
+ var d=document.documentElement;d.classList.add('js');
+ var hero=document.getElementById('inicio');
+ requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('ready');if(hero)hero.classList.add('ready')})});
+ var top=document.querySelector('[data-top]'),prog=document.querySelector('[data-progress]');
+ function onScroll(){var y=scrollY,h=d.scrollHeight-innerHeight;if(top)top.classList.toggle('solid',y>30);if(prog)prog.style.setProperty('--p',h>0?(y/h).toFixed(4):0);d.style.setProperty('--y',y)}
+ addEventListener('scroll',onScroll,{passive:true});onScroll();
+ var els=document.querySelectorAll('[data-r]');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el)})}else{els.forEach(function(el){el.classList.add('in')})}
+ var panel=document.getElementById('menu');
+ if(panel){var opens=document.querySelectorAll('[data-menu-open]'),close=panel.querySelector('[data-menu-close]'),last;
+  function setMenu(on){panel.classList.toggle('open',on);opens.forEach(function(b){b.setAttribute('aria-expanded',on)});document.body.style.overflow=on?'hidden':'';if(on){last=document.activeElement;close.focus()}else if(last){last.focus()}}
+  opens.forEach(function(b){b.addEventListener('click',function(){setMenu(true)})});close.addEventListener('click',function(){setMenu(false)});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))setMenu(false)});}
+ document.querySelectorAll('.map-load').forEach(function(b){b.addEventListener('click',function(){if(window.top!==window&&b.dataset.href){window.open(b.dataset.href,'_blank','noopener');return}var f=document.createElement('iframe');f.title='Mapa: {{ n.nome|e }}';f.src=b.dataset.src;f.setAttribute('allowfullscreen','');f.setAttribute('loading','lazy');b.parentNode.replaceChild(f,b)})});
+ {% block js %}{% endblock %}
+})();
+</script>
+</body>
+</html>
