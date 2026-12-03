@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedro Barbearia · Site de demonstração</title>
+<meta name="description" content="Site de demonstração para barbearia: serviços com preço, agendamento montado direto no WhatsApp, horário de funcionamento ao vivo e galeria.">
+<meta name="theme-color" content="#f3ede3">
+<link rel="canonical" href="https://tailonnn.github.io/previas/modelo-barbearia-cedro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voxsite · demonstração">
+<meta property="og:title" content="Cedro Barbearia · site de demonstração">
+<meta property="og:description" content="Corte no tempo certo, barba no capricho. Modelo de site para barbearia com agendamento pelo WhatsApp.">
+<meta property="og:url" content="https://tailonnn.github.io/previas/modelo-barbearia-cedro/">
+<meta property="og:image" content="https://tailonnn.github.io/previas/modelo-barbearia-cedro/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cedro Barbearia: corte no tempo certo, barba no capricho.">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2322301f'/%3E%3Cpath d='M16 6l6 8h-3l5 6h-4l4 5H8l4-5H8l5-6h-3z' fill='%23e3c98f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../fonts/fonts-384d0093.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Cedro Barbearia (site de demonstração)","inLanguage":"pt-BR","description":"Modelo de site para barbearia criado pela Voxsite. Nome, preços e horários fictícios.","about":{"@type":"BarberShop","name":"Cedro Barbearia","areaServed":"Guaramirim"}}</script>
+<style>
+:root{
+ --papel:#f3ede3;--papel2:#e9e0d2;--papel3:#ddd1bf;--tinta:#1e1b17;--suave:#5c5449;--madeira:#6e4524;--madeira2:#8a5a33;
+ --mata:#1f2b1d;--mata2:#2a3a27;--creme:#f3ead8;--latao:#e3c98f;--latao-esc:#8b6a2e;--linha:rgba(30,27,23,.14);
+ --serif:'Spectral',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif;--r:14px;--max:1180px
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure,dl,dd,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--madeira2);outline-offset:3px;border-radius:6px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;z-index:100;padding:.7rem 1rem;background:var(--tinta);color:#fff}.skip:focus{left:.5rem;top:.5rem}
+.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+.eyebrow{font:600 .78rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--madeira)}
+.h2{font:500 clamp(2rem,4.4vw,3.3rem)/1.05 var(--serif);letter-spacing:-.01em}
+.h2 em{font-style:italic;color:var(--madeira)}
+.lead{color:var(--suave);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-1{background:var(--mata);color:var(--creme)}.btn-1:hover{background:var(--mata2)}
+.btn-2{border-color:var(--tinta);color:var(--tinta)}.btn-2:hover{background:var(--tinta);color:var(--papel)}
+.btn svg{width:20px;height:20px;flex:none}
+.ilustr{position:absolute;right:.6rem;bottom:.6rem;background:rgba(20,18,15,.72);color:#fff;font-size:.7rem;padding:.2rem .5rem;border-radius:99px;letter-spacing:.02em}
+[data-r]{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js [data-r]:not(.in){opacity:0;transform:translateY(22px)}
+
+/* faixa de demonstração */
+.demo{background:var(--mata);color:var(--creme);font-size:.82rem;text-align:center;padding:.5rem 1rem;line-height:1.4}
+.demo a{color:var(--latao);font-weight:600}
+
+/* cabeçalho */
+.hd{position:sticky;top:0;z-index:50}
+.hd::before{content:"";position:absolute;inset:0;z-index:-1;transition:background .3s,box-shadow .3s}
+.hd.rolou::before{background:rgba(243,237,227,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--linha)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{display:block;font:600 1.35rem/1 var(--serif);letter-spacing:.01em}
+.logo small{display:block;font:600 .66rem/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--suave);margin-top:.25rem}
+.nav ul{display:flex;gap:1.8rem;align-items:center}
+.nav a{text-decoration:none;font-weight:500;font-size:.98rem;padding:.4rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .3s}
+.nav a:hover{background-size:100% 1.5px}
+.nav .btn{padding:.6rem 1.2rem;min-height:44px;background:var(--mata);color:var(--creme)}
+.nav .btn:hover{background:var(--mata2)}
+.menu-btn{display:none}
+@media (max-width:899px){
+ .menu-btn{display:inline-flex;align-items:center;gap:.5rem;min-height:46px;padding:.5rem 1rem;border-radius:99px;border:1.5px solid var(--tinta);background:transparent;font-weight:600;cursor:pointer;position:relative;z-index:61}
+ .menu-btn i{display:block;width:18px;height:2px;background:currentColor;position:relative;transition:background .2s}
+ .menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;transition:transform .25s}
+ .menu-btn i::before{top:-6px}.menu-btn i::after{top:6px}
+ .menu-btn[aria-expanded=true]{background:var(--creme);color:var(--mata);border-color:var(--creme)}
+ .menu-btn[aria-expanded=true] i{background:transparent}
+ .menu-btn[aria-expanded=true] i::before{transform:translateY(6px) rotate(45deg)}
+ .menu-btn[aria-expanded=true] i::after{transform:translateY(-6px) rotate(-45deg)}
+ .nav{position:fixed;inset:0;z-index:60;background:var(--mata);color:var(--creme);padding:7rem 1.5rem 2rem;display:flex;flex-direction:column;visibility:hidden;opacity:0;transition:opacity .25s,visibility 0s .25s}
+ .nav.aberto{visibility:visible;opacity:1;transition:opacity .25s}
+ .nav ul{flex-direction:column;align-items:flex-start;gap:.3rem}
+ .nav a{font:500 2.1rem/1.25 var(--serif)}
+ .nav .btn{margin-top:1.4rem;font:600 1rem var(--sans);background:var(--latao);color:var(--mata);min-height:52px;padding:.8rem 1.5rem}
+ body.menu-aberto{overflow:hidden}
+ body.menu-aberto .hd .logo{position:relative;z-index:61;color:var(--creme)}
+ body.menu-aberto .hd .logo small{color:var(--latao)}
+}
+
+/* hero */
+.hero{padding:clamp(1.5rem,4vw,3.5rem) 0 clamp(3rem,6vw,5rem)}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.status{display:inline-flex;align-items:center;gap:.55rem;font-size:.9rem;font-weight:500;padding:.4rem .9rem .4rem .7rem;border-radius:99px;background:var(--papel2);margin-bottom:1.6rem}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#8a8378}
+.status.aberto::before{background:#2f7d3a;box-shadow:0 0 0 4px rgba(47,125,58,.18)}
+.status.fechado::before{background:#a3462c}
+.hero h1{font:400 clamp(2.9rem,7.2vw,5.9rem)/.98 var(--serif);letter-spacing:-.025em}
+.hero h1 em{font-style:italic;color:var(--madeira)}
+.hero h1 span{display:block}
+.hero .lead{margin:1.6rem 0 2.2rem;font-size:1.15rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+.foto-hero{position:relative}
+.foto-hero .moldura{position:relative;border-radius:240px 240px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 10px var(--papel),0 0 0 11px var(--papel3)}
+.foto-hero img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.selo{position:absolute;left:-1.6rem;bottom:2.4rem;width:128px;height:128px;border-radius:50%;background:var(--mata);color:var(--latao);display:grid;place-items:center;text-align:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.selo svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 26s linear infinite}
+.selo b{font:500 1.9rem/1 var(--serif)}
+.selo span{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;margin-top:.2rem}
+@keyframes gira{to{transform:rotate(360deg)}}
+.fatos{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.fatos li{padding:1.3rem 1.4rem;display:flex;gap:.9rem;align-items:flex-start}
+.fatos li+li{border-left:1px solid var(--linha)}
+.fatos svg{width:28px;height:28px;flex:none;color:var(--madeira)}
+.fatos b{display:block;font-weight:600}
+.fatos span{color:var(--suave);font-size:.95rem}
+@media (max-width:899px){
+ .hero-in{grid-template-columns:1fr}
+ .foto-hero{max-width:440px;width:100%;margin:0 auto}
+ .selo{left:-.4rem;width:108px;height:108px}
+ .fatos{grid-template-columns:1fr}
+ .fatos li+li{border-left:0;border-top:1px solid var(--linha)}
+}
+
+/* tábua de preços */
+.tabua{background:var(--mata);color:var(--creme);padding:clamp(4rem,8vw,7rem) 0;position:relative;overflow:hidden}
+.tabua::before{content:"";position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(97deg,transparent 0 22px,#fff 22px 23px,transparent 23px 51px,#fff 51px 52px);pointer-events:none}
+.tabua .eyebrow{color:var(--latao)}
+.tabua .h2 em{color:var(--latao)}
+.tabua .lead{color:#cdc6b6}
+.tabua-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem;position:relative}
+.tabua-topo>div{max-width:640px}
+.tabua-topo .h2{margin:.8rem 0 1rem}
+.precos{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem;position:relative}
+.preco{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:1.4rem 0;border-bottom:1px dashed rgba(243,234,216,.25)}
+.preco h3{font:500 1.45rem/1.2 var(--serif);display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .6rem}
+.valor small{display:block;font:500 .72rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#cdc6b6}
+.preco h3 small{font:500 .78rem/1 var(--sans);color:var(--latao);letter-spacing:.06em;white-space:nowrap}
+.preco .valor{font:500 1.45rem/1.2 var(--serif);color:var(--latao);text-align:right}
+.preco p{color:#cdc6b6;font-size:.95rem;grid-column:1}
+.preco a{grid-column:2;grid-row:2;justify-self:end;align-self:start;font-size:.88rem;font-weight:600;color:var(--creme);text-underline-offset:4px;padding:.35rem 0;min-height:32px;white-space:nowrap}
+.preco a:hover{color:var(--latao)}
+.preco.destaque{position:relative}
+.preco.destaque h3::after{content:"mais pedido";font:600 .64rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--latao);color:var(--mata);padding:.35rem .55rem;border-radius:99px;align-self:center}
+.nota-precos{margin-top:1.8rem;font-size:.88rem;color:#b9b2a2;position:relative}
+@media (max-width:899px){.precos{grid-template-columns:1fr}}
+
+/* agendar */
+.agendar{padding:clamp(4rem,8vw,7rem) 0}
+.ag-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.ag-in .h2{margin:.8rem 0 1.2rem}
+.passos{margin-top:2rem;display:grid;gap:1.1rem;counter-reset:p}
+.passos li{display:flex;gap:1rem;align-items:baseline}
+.passos li::before{counter-increment:p;content:counter(p,decimal-leading-zero);font:500 1.1rem var(--serif);color:var(--madeira);min-width:2rem}
+.form{background:#fffaf2;border:1px solid var(--linha);border-radius:24px;padding:clamp(1.3rem,3vw,2.2rem);box-shadow:0 30px 60px -40px rgba(60,40,20,.35)}
+.form fieldset{border:0;padding:0;margin:0 0 1.5rem}
+.form legend{font-weight:600;margin-bottom:.7rem;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1rem;border-radius:99px;border:1.5px solid var(--papel3);background:var(--papel);font-size:.95rem;font-weight:500;transition:background .2s,border-color .2s,color .2s}
+.chip input:checked+span{background:var(--mata);border-color:var(--mata);color:var(--creme)}
+.chip input:focus-visible+span{outline:3px solid var(--madeira2);outline-offset:2px}
+.chip:hover span{border-color:var(--madeira2)}
+.campo label{display:block;font-weight:600;margin-bottom:.5rem}
+.campo input{width:100%;min-height:50px;padding:.7rem 1rem;border-radius:12px;border:1.5px solid var(--papel3);background:var(--papel)}
+.campo input:focus{border-color:var(--madeira2);outline:none;box-shadow:0 0 0 3px rgba(138,90,51,.25)}
+.previa{margin:1.4rem 0;background:var(--papel2);border-radius:16px 16px 16px 4px;padding:1rem 1.1rem;font-size:.95rem;white-space:pre-line;color:var(--tinta)}
+.previa-rot{font-size:.8rem;font-weight:600;color:var(--suave);letter-spacing:.06em;text-transform:uppercase}
+.form .btn{width:100%}
+@media (max-width:899px){.ag-in{grid-template-columns:1fr}}
+
+/* espaço */
+.espaco{padding:0 0 clamp(4rem,8vw,7rem)}
+.esp-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+.esp-grid figure{position:relative;border-radius:var(--r);overflow:hidden}
+.esp-grid img{width:100%;height:100%;object-fit:cover}
+.esp-texto{grid-column:1/6;grid-row:1/3;align-self:center;padding-right:1rem}
+.esp-texto .h2{margin:.8rem 0 1.2rem}
+.f1{grid-column:6/10;grid-row:1/3;aspect-ratio:3/4}
+.f2{grid-column:10/13;aspect-ratio:1}
+.f3{grid-column:10/13;aspect-ratio:1}
+.f4{grid-column:1/4;aspect-ratio:4/3}
+.f5{grid-column:4/10;aspect-ratio:16/9}
+.f6{grid-column:10/13;aspect-ratio:3/4}
+.f4,.f5,.f6{margin-top:0}
+.numeros{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.numeros b{display:block;font:500 2.4rem/1 var(--serif);color:var(--madeira)}
+.numeros span{font-size:.9rem;color:var(--suave)}
+@media (max-width:899px){
+ .esp-grid{grid-template-columns:1fr 1fr}
+ .esp-texto{grid-column:1/-1;grid-row:auto;padding:0 0 1rem}
+ .f1{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3}
+ .f2,.f3,.f4,.f6{grid-column:auto;aspect-ratio:1}
+ .f5{grid-column:1/-1;aspect-ratio:16/10;order:1}
+}
+
+/* avaliações */
+.aval{padding:clamp(4rem,8vw,6rem) 0;background:var(--papel2)}
+.aval-topo{display:flex;justify-content:space-between;gap:2rem;align-items:flex-end;flex-wrap:wrap;margin-bottom:2.4rem}
+.aval-topo .h2{margin-top:.8rem}
+.aval-aviso{max-width:38ch;font-size:.92rem;color:var(--suave);border-left:3px solid var(--madeira);padding-left:1rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{background:var(--papel);border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;gap:1rem;border:1px solid var(--linha)}
+.estrelas{color:var(--madeira);letter-spacing:.15em;font-size:1.05rem}
+.card blockquote{font:400 1.2rem/1.45 var(--serif)}
+.card footer{margin-top:auto;font-size:.88rem;color:var(--suave);display:flex;justify-content:space-between;gap:.5rem;align-items:center}
+.tag{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--suave);padding:.2rem .5rem;border-radius:99px}
+@media (max-width:899px){.cards{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding:clamp(4rem,8vw,7rem) 0}
+.faq-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem)}
+.faq-in .h2{margin-top:.8rem}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;font:500 1.25rem/1.3 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--tinta);background:linear-gradient(var(--tinta),var(--tinta)) center/12px 1.5px no-repeat,linear-gradient(var(--tinta),var(--tinta)) center/1.5px 12px no-repeat;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 3rem 1.4rem 0;color:var(--suave)}
+@media (max-width:899px){.faq-in{grid-template-columns:1fr}}
+
+/* contato */
+.contato{background:var(--mata);color:var(--creme);padding:clamp(4rem,8vw,7rem) 0 0}
+.contato .eyebrow{color:var(--latao)}
+.ct-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem)}
+.ct-in .h2{margin:.8rem 0 1.4rem}
+.ct-in .h2 em{color:var(--latao)}
+.ct-dados{color:#d4cdbd;display:grid;gap:1.3rem;margin-bottom:2rem}
+.ct-dados b{display:block;color:var(--creme);font-weight:600}
+.horas{width:100%;border-collapse:collapse}
+.horas caption{text-align:left;font:500 1.5rem var(--serif);margin-bottom:.8rem}
+.horas th,.horas td{padding:.7rem 0;border-bottom:1px solid rgba(243,234,216,.16);text-align:left;font-weight:400}
+.horas td{text-align:right;color:#d4cdbd}
+.horas tr.hoje th,.horas tr.hoje td{color:var(--latao);font-weight:600}
+.hoje-tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;background:var(--latao);color:var(--mata);padding:.15rem .45rem;border-radius:99px;margin-left:.4rem;vertical-align:2px}
+.contato .btn-1{background:var(--latao);color:var(--mata)}
+.contato .btn-1:hover{background:#efdbab}
+.contato .status{background:rgba(243,234,216,.1);color:var(--creme)}
+.mapa{position:relative;margin-top:clamp(3rem,6vw,5rem);height:380px;border-top:1px solid rgba(243,234,216,.16)}
+.mapa iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.3)}
+.map-load{width:100%;height:100%;border:0;cursor:pointer;color:var(--creme);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;text-align:center;padding:1.5rem;background:radial-gradient(circle at 50% 45%,rgba(227,201,143,.16),transparent 60%),repeating-linear-gradient(0deg,transparent 0 38px,rgba(243,234,216,.06) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(243,234,216,.06) 38px 39px),var(--mata2)}
+.map-load svg{width:44px;height:44px;color:var(--latao)}
+.map-load strong{font:500 1.5rem var(--serif)}
+.map-load small{color:#cdc6b6;max-width:36ch}
+.map-load:hover strong{text-decoration:underline;text-underline-offset:5px}
+@media (max-width:899px){.ct-in{grid-template-columns:1fr}}
+
+/* rodapé */
+.rp{background:#161f15;color:#cdc6b6;font-size:.9rem;padding:2.2rem 0 6.5rem}
+.rp-in{display:flex;justify-content:space-between;gap:1.2rem 2rem;flex-wrap:wrap}
+.rp a{color:var(--creme);text-underline-offset:3px}
+.rp p+p{margin-top:.3rem}
+@media (min-width:900px){.rp{padding-bottom:2.2rem}}
+
+/* barra fixa no celular */
+.fixa{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;display:flex;transform:translateY(140%);visibility:hidden;transition:transform .35s,visibility 0s .35s}
+.fixa.ver{transform:none;visibility:visible;transition:transform .35s}
+.fixa .btn{flex:1;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
+@media (min-width:900px){.fixa{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<aside class="demo" aria-label="Aviso"><p>Site de demonstração: nome, preços e horários são fictícios. <a href="https://tailonnn.github.io/portfolio/">Quero um site assim</a></p></aside>
+
+<header class="hd" data-header>
+ <div class="wrap hd-in">
+  <a class="logo" href="#topo" aria-label="Cedro Barbearia, início">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#1f2b1d"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#e3c98f" stroke-width=".8" opacity=".6"/><path d="M24 9l7.5 10h-4l6 8h-4.5l5.5 7h-21l5.5-7H14.5l6-8h-4z" fill="#e3c98f"/><rect x="22.6" y="34" width="2.8" height="5" fill="#e3c98f"/></svg>
+   <span><b>Cedro</b><small>Barbearia</small></span>
+  </a>
+  <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i aria-hidden="true"></i><span aria-hidden="true">Menu</span></button>
+  <nav class="nav" id="menu" aria-label="Principal">
+   <ul>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#agendar">Agendar</a></li>
+    <li><a href="#espaco">O espaço</a></li>
+    <li><a href="#duvidas">Dúvidas</a></li>
+    <li><a href="#contato">Contato</a></li>
+    <li><a class="btn btn-1" href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cedro%20e%20quero%20agendar%20um%20hor%C3%A1rio.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar no WhatsApp</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="topo" aria-labelledby="h1">
+ <div class="wrap">
+  <div class="hero-in">
+   <div data-r>
+    <p class="status" data-status-box hidden data-status='{"2":[9,20],"3":[9,20],"4":[9,20],"5":[9,20],"6":[8,17]}'><span data-status-txt>Horário de hoje</span></p>
+    <h1 id="h1"><span>Corte no</span><span><em>tempo certo.</em></span><span>Barba no capricho.</span></h1>
+    <p class="lead">Barbearia de hora marcada no centro de Guaramirim. Você chega, senta e sai do jeito que pediu, sem fila e sem pressa.</p>
+    <div class="acoes">
+     <a class="btn btn-1" href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cedro%20e%20quero%20agendar%20um%20hor%C3%A1rio.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Agendar no WhatsApp</a>
+     <a class="btn btn-2" href="#servicos">Ver serviços e preços</a>
+    </div>
+   </div>
+   <div class="foto-hero" data-r>
+    <figure class="moldura"><img src="../img/pool/b-06.jpg" alt="Barbeiro aparando a barba de um cliente com tesoura" width="1000" height="1500" class="hero-img" fetchpriority="high"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+    <div class="selo" aria-hidden="true">
+     <svg viewBox="0 0 128 128"><defs><path id="circ" d="M64 64m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs><text font-size="10.5" letter-spacing="3.6" fill="currentColor" font-family="Instrument Sans,sans-serif" font-weight="600"><textPath href="#circ">HORA MARCADA · SEM FILA · CAFÉ POR CONTA ·</textPath></text></svg>
+     <div><b>Ter</b><span>a sábado</span></div>
+    </div>
+   </div>
+  </div>
+  <ul class="fatos" data-r>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hora marcada de verdade</b><span>Seu horário é seu. Atraso nosso não acontece.</span></div></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V8Z"/><path d="M16 9h1.5a2.5 2.5 0 0 1 0 5H16M8 4v1.5M11 3v2.5M14 4v1.5"/></svg><div><b>Café passado na hora</b><span>Água, café e conversa boa por conta da casa.</span></div></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><div><b>Bem no centro</b><span>Fácil de chegar e com vaga na rua.</span></div></li>
+  </ul>
+ </div>
+</section>
+
+<section class="tabua" id="servicos" aria-labelledby="t-serv">
+ <div class="wrap">
+  <div class="tabua-topo">
+   <div data-r>
+    <p class="eyebrow">Serviços</p>
+    <h2 class="h2" id="t-serv">A tábua <em>de preços</em></h2>
+    <p class="lead">Preço na parede, sem surpresa no fim. Toque em “Agendar” e a conversa já abre com o serviço escolhido.</p>
+   </div>
+  </div>
+  <ul class="precos">
+   <li class="preco destaque" data-r><h3>Corte + barba <small>60 min</small></h3><span class="valor">R$ 75</span><p>O combo completo, com toalha quente e finalização.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Corte%20%2B%20barba%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">corte + barba</span></a></li>
+   <li class="preco" data-r><h3>Corte <small>40 min</small></h3><span class="valor">R$ 45</span><p>Tesoura ou máquina, lavagem e finalização com pomada.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20um%20Corte%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">corte</span></a></li>
+   <li class="preco" data-r><h3>Barba <small>30 min</small></h3><span class="valor">R$ 35</span><p>Toalha quente, navalha e balm hidratante.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Barba%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">barba</span></a></li>
+   <li class="preco" data-r><h3>Degradê na navalha <small>45 min</small></h3><span class="valor">R$ 50</span><p>Fade bem desenhado, do zero ao comprimento que você quiser.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Degrad%C3%AA%20na%20navalha%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">degradê na navalha</span></a></li>
+   <li class="preco" data-r><h3>Pigmentação de barba <small>20 min</small></h3><span class="valor">R$ 30</span><p>Preenche falhas e deixa o contorno marcado por dias.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Pigmenta%C3%A7%C3%A3o%20de%20barba%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">pigmentação de barba</span></a></li>
+   <li class="preco" data-r><h3>Corte infantil <small>30 min</small></h3><span class="valor">R$ 40</span><p>Até 10 anos, com paciência e desenho na hora.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Corte%20infantil%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">corte infantil</span></a></li>
+   <li class="preco" data-r><h3>Sobrancelha <small>10 min</small></h3><span class="valor">R$ 15</span><p>Limpeza na navalha, discreta e natural.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20Sobrancelha%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar <span class="sr">sobrancelha</span></a></li>
+   <li class="preco" data-r><h3>Platinado <small>2 h</small></h3><span class="valor"><small>a partir de</small>R$ 120</span><p>Descoloração com cuidado e tonalização. Valor final na avaliação.</p><a href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Platinado%20na%20Cedro.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Perguntar <span class="sr">sobre platinado</span></a></li>
+  </ul>
+  <p class="nota-precos">Pix, dinheiro e cartão. Valores de exemplo para esta demonstração.</p>
+ </div>
+</section>
+
+<section class="agendar" id="agendar" aria-labelledby="t-ag">
+ <div class="wrap ag-in">
+  <div data-r>
+   <p class="eyebrow">Agendamento</p>
+   <h2 class="h2" id="t-ag">Monte seu horário <em>em 20 segundos</em></h2>
+   <p class="lead">Escolha o serviço, o dia e o período. A mensagem chega pronta no WhatsApp e a gente só confirma o horário.</p>
+   <ol class="passos">
+    <li>Marque o que você quer fazer.</li>
+    <li>Escolha o melhor dia e período.</li>
+    <li>Envie e receba a confirmação.</li>
+   </ol>
+  </div>
+  <form class="form" data-montador data-wa="5547991477267" data-sufixo="&#10;&#10;(Mensagem de teste do site de demonstração Cedro Barbearia.)" data-base="Olá! Quero agendar na Cedro Barbearia." data-r>
+   <fieldset data-campo="Serviço">
+    <legend>Serviço</legend>
+    <div class="chips">
+     <label class="chip"><input type="radio" name="servico" value="Corte + barba" checked><span>Corte + barba</span></label>
+     <label class="chip"><input type="radio" name="servico" value="Corte"><span>Corte</span></label>
+     <label class="chip"><input type="radio" name="servico" value="Barba"><span>Barba</span></label>
+     <label class="chip"><input type="radio" name="servico" value="Degradê na navalha"><span>Degradê</span></label>
+     <label class="chip"><input type="radio" name="servico" value="Corte infantil"><span>Infantil</span></label>
+    </div>
+   </fieldset>
+   <fieldset data-campo="Dia">
+    <legend>Dia</legend>
+    <div class="chips">
+     <label class="chip"><input type="radio" name="dia" value="terça"><span>Ter</span></label>
+     <label class="chip"><input type="radio" name="dia" value="quarta"><span>Qua</span></label>
+     <label class="chip"><input type="radio" name="dia" value="quinta"><span>Qui</span></label>
+     <label class="chip"><input type="radio" name="dia" value="sexta"><span>Sex</span></label>
+     <label class="chip"><input type="radio" name="dia" value="sábado"><span>Sáb</span></label>
+    </div>
+   </fieldset>
+   <fieldset data-campo="Período">
+    <legend>Período</legend>
+    <div class="chips">
+     <label class="chip"><input type="radio" name="periodo" value="manhã"><span>Manhã</span></label>
+     <label class="chip"><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+     <label class="chip"><input type="radio" name="periodo" value="noite (até 20h)"><span>Noite</span></label>
+    </div>
+   </fieldset>
+   <div class="campo"><label for="nome">Seu nome <span style="font-weight:400;color:var(--suave)">(opcional)</span></label><input id="nome" type="text" autocomplete="given-name" data-campo="Meu nome"></div>
+   <p class="previa-rot" id="rot-previa" style="margin-top:1.4rem">Sua mensagem</p>
+   <p class="previa" data-preview aria-live="polite" aria-labelledby="rot-previa" style="margin-top:.5rem">Olá! Quero agendar na Cedro Barbearia.
+Serviço: Corte + barba.</p>
+   <a class="btn btn-1" data-enviar href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Quero%20agendar%20na%20Cedro%20Barbearia.%0AServi%C3%A7o%3A%20Corte%20%2B%20barba.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="espaco" id="espaco" aria-labelledby="t-esp">
+ <div class="wrap esp-grid">
+  <div class="esp-texto" data-r>
+   <p class="eyebrow">O espaço</p>
+   <h2 class="h2" id="t-esp">Madeira, luz natural e <em>conversa boa</em></h2>
+   <p class="lead">Três cadeiras, piso de ladrilho e uma vitrola que não para. A Cedro foi pensada para ser o intervalo da sua semana.</p>
+   <div class="numeros"><div><b>3</b><span>cadeiras</span></div><div><b>5</b><span>dias por semana</span></div><div><b>0</b><span>fila</span></div></div>
+  </div>
+  <figure class="f1" data-r><img src="../img/pool/b-09.jpg" alt="Cadeira de barbeiro clássica em um salão claro com piso de ladrilhos" width="1125" height="1500" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+  <figure class="f2" data-r><img src="../img/pool/b-12.jpg" alt="Navalha e pincel de barbear sobre fundo claro" width="1200" height="800" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+  <figure class="f3" data-r><img src="../img/pool/b-04.jpg" alt="Barbeiro cortando cabelo com tesoura e pente" width="1200" height="800" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+  <figure class="f4" data-r><img src="../img/pool/b-11.jpg" alt="Máquinas de corte e escova organizadas na bancada" width="1200" height="800" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+  <figure class="f5" data-r><img src="../img/pool/b-01.jpg" alt="Cliente na cadeira recebendo acabamento de corte com máquina" width="1200" height="800" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+  <figure class="f6" data-r><img src="../img/pool/b-19.jpg" alt="Homem de perfil com degradê e barba cheia bem desenhada" width="1000" height="1500" loading="lazy" decoding="async"><figcaption class="ilustr">foto ilustrativa</figcaption></figure>
+ </div>
+</section>
+
+<section class="aval" aria-labelledby="t-aval">
+ <div class="wrap">
+  <div class="aval-topo">
+   <div data-r><p class="eyebrow">Avaliações</p><h2 class="h2" id="t-aval">O que os clientes <em>contam</em></h2></div>
+   <p class="aval-aviso" data-r>Exemplo de layout. No site de um cliente, aqui entram as avaliações reais do Google, com a nota e a data da consulta.</p>
+  </div>
+  <ul class="cards">
+   <li class="card" data-r><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Texto de exemplo: atendimento no horário, corte do jeito que pedi e café bom.”</blockquote><footer><span>Nome do cliente</span><span class="tag">Exemplo</span></footer></li>
+   <li class="card" data-r><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Texto de exemplo: a barba com toalha quente vale cada minuto.”</blockquote><footer><span>Nome do cliente</span><span class="tag">Exemplo</span></footer></li>
+   <li class="card" data-r><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span><blockquote>“Texto de exemplo: levei meu filho e ele saiu querendo voltar.”</blockquote><footer><span>Nome do cliente</span><span class="tag">Exemplo</span></footer></li>
+  </ul>
+ </div>
+</section>
+
+<section class="faq" id="duvidas" aria-labelledby="t-faq">
+ <div class="wrap faq-in">
+  <div data-r><p class="eyebrow">Dúvidas</p><h2 class="h2" id="t-faq">Antes de <em>sentar na cadeira</em></h2></div>
+  <div data-r>
+   <details><summary>Precisa agendar ou posso chegar?</summary><p>Trabalhamos com hora marcada para ninguém esperar. Se tiver um horário livre, dá para encaixar na hora: mande uma mensagem antes.</p></details>
+   <details><summary>Quanto tempo antes devo avisar se não puder ir?</summary><p>Pedimos pelo menos 2 horas de antecedência. Assim o horário fica para outra pessoa.</p></details>
+   <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Pix, dinheiro e cartão de débito ou crédito.</p></details>
+   <details><summary>Atendem criança?</summary><p>Sim, a partir de 2 anos. Para os pequenos, os horários da manhã costumam ser mais tranquilos.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contato" id="contato" aria-labelledby="t-ct">
+ <div class="wrap ct-in">
+  <div data-r>
+   <p class="eyebrow">Contato</p>
+   <h2 class="h2" id="t-ct">Seu horário <em>está esperando</em></h2>
+   <div class="ct-dados">
+    <p><b>Endereço</b>Centro, Guaramirim/SC. Endereço fictício: o mapa mostra só a cidade.</p>
+    <p><b>Atendimento</b>Pelo WhatsApp, de terça a sábado.</p>
+   </div>
+   <p class="status" data-status-box hidden><span data-status-txt></span></p>
+   <div class="acoes" style="margin-top:.6rem"><a class="btn btn-1" href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cedro%20e%20quero%20agendar%20um%20hor%C3%A1rio.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Chamar no WhatsApp</a></div>
+  </div>
+  <div data-r>
+   <table class="horas">
+    <caption>Horários</caption>
+    <tbody>
+     <tr data-dia="1"><th scope="row">Segunda</th><td>Fechado</td></tr>
+     <tr data-dia="2"><th scope="row">Terça</th><td>9h às 20h</td></tr>
+     <tr data-dia="3"><th scope="row">Quarta</th><td>9h às 20h</td></tr>
+     <tr data-dia="4"><th scope="row">Quinta</th><td>9h às 20h</td></tr>
+     <tr data-dia="5"><th scope="row">Sexta</th><td>9h às 20h</td></tr>
+     <tr data-dia="6"><th scope="row">Sábado</th><td>8h às 17h</td></tr>
+     <tr data-dia="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+ <div class="mapa">
+  <button type="button" class="map-load" data-lugar="Guaramirim" data-src="https://www.google.com/maps?q=Guaramirim,+SC&amp;output=embed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><strong>Ver no mapa</strong><small>Ao tocar, o mapa é carregado do Google Maps.</small></button>
+ </div>
+</section>
+</main>
+
+<footer class="rp">
+ <div class="wrap rp-in">
+  <div><p><strong style="color:var(--creme)">Cedro Barbearia</strong> · Guaramirim/SC</p><p>Site de demonstração com nome e dados fictícios. Fotos ilustrativas (Unsplash).</p></div>
+  <div><p>Site feito pela <a href="https://tailonnn.github.io/portfolio/">Voxsite</a> · <a href="../privacidade/">Política de privacidade</a></p><p>© <span data-ano>2026</span></p></div>
+ </div>
+</footer>
+
+<div class="fixa" data-fixa><a class="btn btn-1" href="https://wa.me/5547991477267?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cedro%20e%20quero%20agendar%20um%20hor%C3%A1rio.%0A%0A%28Mensagem%20de%20teste%20do%20site%20de%20demonstra%C3%A7%C3%A3o%20Cedro%20Barbearia.%29">Agendar no WhatsApp</a></div>
+<script>(function(){
+var d=document,root=d.documentElement;root.classList.add('js');
+var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* menu */
+var mb=d.querySelector('[data-menu-btn]'),nav=d.getElementById('menu');
+if(mb&&nav){
+ var aberto=function(){return mb.getAttribute('aria-expanded')==='true'};
+ var set=function(o){mb.setAttribute('aria-expanded',String(o));mb.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');nav.classList.toggle('aberto',o);d.body.classList.toggle('menu-aberto',o)};
+ mb.addEventListener('click',function(){set(!aberto())});
+ nav.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&aberto()){set(false);mb.focus()}});
+ var mq=matchMedia('(min-width: 900px)');var f=function(){if(mq.matches)set(false)};mq.addEventListener?mq.addEventListener('change',f):mq.addListener(f);
+}
+/* cabeçalho ao rolar */
+var hd=d.querySelector('[data-header]');
+if(hd){var s=function(){hd.classList.toggle('rolou',scrollY>12)};addEventListener('scroll',s,{passive:true});s()}
+/* revelação */
+var rs=d.querySelectorAll('[data-r]');
+if(!reduz&&'IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+ rs.forEach(function(el){io.observe(el)});
+}else{rs.forEach(function(el){el.classList.add('in')})}
+/* mapa só ao clicar */
+d.querySelectorAll('.map-load').forEach(function(b){b.addEventListener('click',function(){var fr=d.createElement('iframe');fr.title='Mapa de '+(b.dataset.lugar||'');fr.src=b.dataset.src;fr.setAttribute('allowfullscreen','');fr.setAttribute('referrerpolicy','no-referrer-when-downgrade');b.parentNode.replaceChild(fr,b)})});
+/* aberto agora */
+var st=d.querySelector('[data-status]');
+var hor=st?JSON.parse(st.dataset.status):null;
+if(hor){
+ var DIAS=['dom','seg','ter','qua','qui','sex','sáb'];
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),agora=(+p.hour%24)+(+p.minute)/60;
+ var hm=function(h){var H=Math.floor(h),M=Math.round((h-H)*60);return H+'h'+(M?String(M).padStart(2,'0'):'')};
+ var txt,ab=false,hoje=hor[wd];
+ if(hoje&&agora>=hoje[0]&&agora<hoje[1]){ab=true;txt='Aberto agora · fecha às '+hm(hoje[1])}
+ else{for(var i=0;i<8;i++){var k=(wd+i)%7,h=hor[k];if(h&&(i>0||agora<h[0])){txt='Fechado agora · abre '+(i===0?'hoje':i===1?'amanhã':DIAS[k])+' às '+hm(h[0]);break}}}
+ d.querySelectorAll('[data-status-txt]').forEach(function(el){el.textContent=txt});
+ d.querySelectorAll('[data-status-box]').forEach(function(el){el.classList.add(ab?'aberto':'fechado');el.hidden=false});
+ var row=d.querySelector('[data-dia="'+wd+'"]');if(row){row.classList.add('hoje');var t=row.querySelector('th');if(t)t.insertAdjacentHTML('beforeend',' <span class="hoje-tag">hoje</span>')}
+}
+/* montador de mensagem */
+d.querySelectorAll('[data-montador]').forEach(function(fm){
+ var out=fm.querySelector('[data-preview]'),btn=fm.querySelector('[data-enviar]');
+ var upd=function(){
+  var linhas=[fm.dataset.base];
+  fm.querySelectorAll('[data-campo]').forEach(function(c){
+   var v='';
+   if(c.matches('fieldset')){var x=c.querySelectorAll('input:checked');v=[].map.call(x,function(i){return i.value}).join(', ')}
+   else v=c.value.trim();
+   if(v)linhas.push(c.dataset.campo+': '+v+'.');
+  });
+  var msg=linhas.join('\n');out.textContent=msg;
+  btn.href='https://wa.me/'+fm.dataset.wa+'?text='+encodeURIComponent(msg+fm.dataset.sufixo);
+ };
+ fm.addEventListener('input',upd);fm.addEventListener('change',upd);
+ fm.addEventListener('submit',function(e){e.preventDefault();btn.click()});
+ upd();
+});
+/* abas */
+d.querySelectorAll('[role=tablist]').forEach(function(tl){
+ var tabs=[].slice.call(tl.querySelectorAll('[role=tab]'));
+ var sel=function(t,foco){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;var pn=d.getElementById(x.getAttribute('aria-controls'));if(pn)pn.hidden=!on});if(foco)t.focus();tl.dispatchEvent(new CustomEvent('aba',{detail:t}))};
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){var j={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(j===undefined)return;e.preventDefault();sel(tabs[(j+tabs.length)%tabs.length],true)})});
+ sel(tabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0]||tabs[0]);
+});
+/* ano */
+d.querySelectorAll('[data-ano]').forEach(function(el){el.textContent=new Date().getFullYear()});
+})();
+</script>
+<script>(function(){var f=document.querySelector('[data-fixa]'),h=document.querySelector('.hero .acoes'),c=document.getElementById('contato');if(!f||!('IntersectionObserver' in window))return;var a=true,b=false;var u=function(){f.classList.toggle('ver',!a&&!b)};new IntersectionObserver(function(e){a=e[0].isIntersecting;u()}).observe(h);new IntersectionObserver(function(e){b=e[0].isIntersecting;u()}).observe(c);})();</script>
+</body>
+</html>
